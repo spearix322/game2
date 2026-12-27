@@ -1,0 +1,11 @@
+{
+  "title": "Your AI codes with OLD docs. Give it new ones",
+  "description": "AI models learn from data that ends at a certain date, but libraries keep changing. Example: Next.js 16 deprecated the middleware file name and renamed it to proxy.\n\nThe fix is Context7, which gives your AI current docs:\n1. Run: npx ctx7 setup (needs Node.js 22.13 or newer), sign in and pick your agent\n2. Ask like normal and add: use context7\n3. Name your library version, for example Next.js 16\n\nContext7 docs are community-contributed, so still read the code and run your tests.\n\n#vibecoding #claudecode #nextjs",
+  "tags": "vibe coding, context7, claude code, nextjs 16, mcp server, ai coding, cursor, outdated docs, web development",
+  "caption": "Your AI may be coding from old docs 📚\n\nIts training stopped. Your libraries kept updating.\n\n1. Run: npx ctx7 setup\n2. Sign in and pick your agent\n3. Ask like normal and add \"use context7\"\n\nTell it your version, and still run your tests.\n\nSave this for your next project.\n\n#vibecoding #claudecode #nextjs #aicoding #webdev",
+  "sources": [
+    "https://github.com/upstash/context7",
+    "https://context7.com/docs/clients/cli",
+    "https://nextjs.org/docs/app/api-reference/file-conventions/proxy"
+  ]
+}
