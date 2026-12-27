@@ -54,10 +54,10 @@ def frame(f):
         z=1.0+.035*q;im=cv2.warpAffine(im,np.float32([[z,0,540*(1-z)],[0,z,800*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
     im=np.clip(im,0,255);im=bloom(im)*VG
     if f and u<.12 and sh!=L[max(0,i-1)]['shot'] and l['id'] in('c2','e2','a3'): im=im*(1-.35*(1-u/.12))+255*.35*(1-u/.12)
-    if RW<=t<CS[0]:
+    if RW<=t<RW+1.1 or CS[0]-.45<=t<CS[0]:
         v=t-RW;o=np.roll(im,int(14*math.sin(t*50)),1);im[...,2]=o[...,2];im[(np.arange(H)+int(t*900))%14<4]*=.72;y=int((t*1700)%(H+200))-100;im[max(0,y):max(0,y+70)]=np.roll(im[max(0,y):max(0,y+70)],60,1)*1.15
     im=np.clip(im,0,255).astype(np.uint8)
-    if RW<=t<CS[0]: over(im,RWI,330,0)
+    if RW<=t<RW+1.1 or CS[0]-.45<=t<CS[0]: over(im,RWI,330,0)
     if l['id'] in CARD: s=e3(u/.28)-e3((u-(end-l['t0'])+.2)/.2);over(im,card(l['id']),int(210-90*(1-s)),0,s)
     if CS[0]<=t<DN: n=sum(c<=t for c in CS)-1;e=(CS+[DN])[n+1];over(im,bar(n,int(20*(t-CS[n])/(e-CS[n]))),118,0)
     c=cv2.imread(S+f'cap/{f:05d}.png',-1)

@@ -377,9 +377,9 @@ def pose(f):
         toaster((.42,-.35,0),[WS('a1','toast')]);c0=WS('a1','coin')-.1
         if t>c0: v=t-c0;show(CN,True);CN.location=(.18,-.72,.16+.55*math.sin(min(1,v/.5)*math.pi)*(v<.5));CN.rotation_euler=(0,0,v*14*(v<.5));CN.scale=(min(1,v/.1+.01),)*3
         r0=WS('a1','rocket')-.12
-        if t>r0: v=t-r0;show(RK,True);z=max(0,v-.32);RK.location=(.66,-.98,3.2*z*z);RK.scale=(max(.01,pop(v/.25)),)*3;RK.rotation_euler=(0,.05*math.sin(t*40),0);RF.hide_render=v<.25;RF.scale=(1,1,1+.3*math.sin(t*60))
+        if t>r0: v=t-r0;show(RK,True);z=max(0,v-.32);RK.location=(.36,-1.02,3.2*z*z);RK.scale=(max(.01,pop(v/.25)),)*3;RK.rotation_euler=(0,.05*math.sin(t*40),0);RF.hide_render=v<.25;RF.scale=(1,1,1+.3*math.sin(t*60))
     if d_=='a3':
-        toaster((.42,-.35,0));show(CN,True);CN.location=(.18,-.72,.16);CN.scale=(1,)*3;CN.rotation_euler=(0,0,0);show(RK,True);RF.hide_render=True;v=u;zz=max(0,1.6-3.4*v*v);RK.scale=(1,)*3;RK.location=(.62,-1.0,.11+zz if zz==0 else zz);RK.rotation_euler=(0,1.5 if zz==0 else 2.6,.3)
+        toaster((.42,-.35,0));show(CN,True);CN.location=(.18,-.72,.16);CN.scale=(1,)*3;CN.rotation_euler=(0,0,0);show(RK,True);RF.hide_render=True;v=u;zz=max(0,1.6-3.4*v*v);RK.scale=(.72,)*3;RK.location=(-.0,-1.22,.08+zz if zz==0 else zz);RK.rotation_euler=(0,1.5 if zz==0 else 2.6,.3)
     if d_ in('b3','b6'):
         if d_=='b3': show(BU,True);g0=WS('b3','wrote');show(BB,t<g0);show(BG_,t>=g0);k_=1-.35*math.exp(-abs(t-g0)*9);BB.scale=(.15,.13,.1*k_);BG_.scale=BB.scale;BU.scale=(1.1,)*3;BU.rotation_euler=(0,0,-.12)
         else: show(NB,True);v=pop(u/.3);NB.scale=(max(.01,v*1.05),)*3;NB.rotation_euler=(-.12,.03*math.sin(t*2),-.14)
