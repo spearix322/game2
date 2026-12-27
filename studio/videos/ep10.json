@@ -1,0 +1,7 @@
+{
+  "title": "Your form check protects nothing. Fix it like this",
+  "description": "A check in the browser is good for catching typos, but anyone can skip it and send a request straight to your server. So check again on the server.\n\n1. Describe the data you expect, for example with Zod\n2. Check every request with safeParse and reject bad data with a 400 error\n3. Look up the price in your own database. Never use a price sent by the browser\n\nThe same goes for user roles, discounts and user IDs: the server decides.\n\nTry this prompt: \"Find every endpoint that trusts data from the browser, and add server-side validation.\" Then review the changes yourself.\n\nThe shop on screen is an example.\n\n#vibecoding #websecurity #webdev",
+  "tags": "server side validation, form validation, zod, web security, vibe coding, ai coding, typescript, web development, api security",
+  "caption": "Nice door. Where are the walls? 🚪🦆\n\nA form check in the browser is easy to skip.\n\n1. Describe your data on the server (Zod helps)\n2. Check every request, reject bad data\n3. Look up the price in your own database\n\nSave this before you take your first payment.\n\n#vibecoding #websecurity #webdev #typescript #aicoding",
+  "sources": ["https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation", "https://zod.dev/basics"]
+}
