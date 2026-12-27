@@ -1,5 +1,6 @@
 {
  "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep13.mp4",
  "title": "Your AI graded its own homework. Add a reviewer",
- "caption": "\"I graded my own homework. A+!\" 📝🤖\n\nGive your AI a second pair of eyes:\n\n1. Create a code-reviewer subagent in Claude Code\n2. Give it only Read, Grep and Glob\n3. Call it after every feature\n\nDo you let your AI check its own code?\n\n#vibecoding #claudecode #codereview #aiagents #webdev"
+ "caption": "\"I graded my own homework. A+!\" 📝🤖\n\nGive your AI a second pair of eyes:\n\n1. Create a code-reviewer subagent in Claude Code\n2. Give it only Read, Grep and Glob\n3. Call it after every feature\n\nDo you let your AI check its own code?\n\n#vibecoding #claudecode #codereview #aiagents #webdev",
+ "x_text": "\"I graded my own homework. A+!\" 📝🤖\n\nGive your AI a second pair of eyes: a code-reviewer subagent that can only read, called after every feature.\n\nDo you let your AI check its own code?\n\n#vibecoding #claudecode"
 }

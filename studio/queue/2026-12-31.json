@@ -1,5 +1,6 @@
 {
  "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep06.mp4",
  "title": "One prompt broke my whole app. Do this first",
- "caption": "It worked five minutes ago... then came one more prompt 💥\n\nMake a save point first:\n\n1. git add . + git commit\n2. Broke it? git restore .\n3. In Claude Code: /rewind\n\nCareful: git restore . deletes edits you did not commit.\n\nSend this to someone who never commits.\n\n#vibecoding #git #claudecode #aicoding #webdev"
+ "caption": "It worked five minutes ago... then came one more prompt 💥\n\nMake a save point first:\n\n1. git add . + git commit\n2. Broke it? git restore .\n3. In Claude Code: /rewind\n\nCareful: git restore . deletes edits you did not commit.\n\nSend this to someone who never commits.\n\n#vibecoding #git #claudecode #aicoding #webdev",
+ "x_text": "It worked five minutes ago... then came one more prompt 💥\n\nMake a save point first:\n\n1. git add . + git commit\n2. Broke it? git restore .\n\nCareful: git restore . deletes edits you did not commit.\n\n#vibecoding #git"
 }

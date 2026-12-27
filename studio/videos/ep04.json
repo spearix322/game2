@@ -7,5 +7,6 @@
     "https://github.com/upstash/context7",
     "https://context7.com/docs/clients/cli",
     "https://nextjs.org/docs/app/api-reference/file-conventions/proxy"
-  ]
+  ],
+  "x_text": "Your AI may be coding from old docs 📚\n\n1. Run: npx ctx7 setup\n2. Sign in and pick your agent\n3. Ask like normal and add \"use context7\"\n\nTell it your version, and still run your tests.\n\n#vibecoding #claudecode"
 }

@@ -10,5 +10,6 @@
     "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools",
     "https://docs.stripe.com/keys-best-practices",
     "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety"
-  ]
+  ],
+  "x_text": "Your API key might be public right now 🔑\n\nIf your app calls an AI API from the browser, anyone can read the key in the Network tab.\n\n1. Revoke it, make a new one\n2. Call the API from your server\n3. Keep .env out of git\n\n#vibecoding #webdev"
 }

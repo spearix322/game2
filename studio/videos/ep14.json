@@ -3,5 +3,9 @@
   "description": "localhost means \"this computer\", so your friends can't open it. Put your app online instead.\n\n1. Push your project to GitHub. First check that .env* is in your .gitignore, so your secret keys stay out\n2. On Vercel, import that project and add your keys as environment variables\n3. Press Deploy and wait for your real link\n4. Open it on your phone and test sign-up before your users do\n\nAfter that, a git push deploys the new version.\n\nIn Next.js, anything that starts with NEXT_PUBLIC_ is visible in the browser, so never use that prefix for a secret.\n\nOther hosts work in a similar way. Check each host's current plans and limits first.\n\n#vibecoding #webdev #nextjs",
   "tags": "localhost, deploy website, vercel, nextjs deploy, vibe coding, environment variables, github, web development, ai coding",
   "caption": "\"My app is live! localhost:3000!\" 📱❌\n\nThat link only works on your computer.\n\n1. Push to GitHub, keep .env out\n2. Import it on Vercel, add your keys\n3. Deploy and get a real link\n4. Test it on your phone first\n\nSend this to someone who shared a localhost link.\n\n#vibecoding #webdev #nextjs #aicoding #buildinpublic",
-  "sources": ["https://github.com/vercel/vercel", "https://github.com/vercel/next.js/blob/canary/docs/01-app/02-guides/environment-variables.mdx"]
+  "sources": [
+    "https://github.com/vercel/vercel",
+    "https://github.com/vercel/next.js/blob/canary/docs/01-app/02-guides/environment-variables.mdx"
+  ],
+  "x_text": "\"My app is live! localhost:3000!\" 📱❌\n\nThat link only works on your computer.\n\n1. Push to GitHub, keep .env out\n2. Import it on Vercel, add your keys\n3. Deploy, then test it on your phone\n\n#vibecoding #webdev"
 }

@@ -1,5 +1,6 @@
 {
  "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep14.mp4",
  "title": "Your localhost link only works for you. Do this",
- "caption": "\"My app is live! localhost:3000!\" 📱❌\n\nThat link only works on your computer.\n\n1. Push to GitHub, keep .env out\n2. Import it on Vercel, add your keys\n3. Deploy and get a real link\n4. Test it on your phone first\n\nSend this to someone who shared a localhost link.\n\n#vibecoding #webdev #nextjs #aicoding #buildinpublic"
+ "caption": "\"My app is live! localhost:3000!\" 📱❌\n\nThat link only works on your computer.\n\n1. Push to GitHub, keep .env out\n2. Import it on Vercel, add your keys\n3. Deploy and get a real link\n4. Test it on your phone first\n\nSend this to someone who shared a localhost link.\n\n#vibecoding #webdev #nextjs #aicoding #buildinpublic",
+ "x_text": "\"My app is live! localhost:3000!\" 📱❌\n\nThat link only works on your computer.\n\n1. Push to GitHub, keep .env out\n2. Import it on Vercel, add your keys\n3. Deploy, then test it on your phone\n\n#vibecoding #webdev"
 }

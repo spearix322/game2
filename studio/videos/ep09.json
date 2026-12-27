@@ -3,5 +3,9 @@
   "description": "Connecting your database to an AI is useful, but do not hand it the delete button. Supabase's MCP server has a read-only mode.\n\n1. Connect it with your project and read_only=true:\nclaude mcp add --transport http supabase \"https://mcp.supabase.com/mcp?project_ref=YOUR_PROJECT_REF&read_only=true\"\nThen open Claude Code, type /mcp and sign in\n2. Use a test project, not the one with real customers\n3. Keep manual approval on, and read each query before you say yes\n\nWhy it matters: text stored in your data can contain instructions aimed at your AI. That is called prompt injection.\n\nGood to know: read-only stops changes, but it can still read private data. So do not connect real customer data unless you need to.\n\nThe data in this video is fake.\n\n#supabase #vibecoding #claudecode",
   "tags": "supabase mcp, read only, prompt injection, vibe coding, claude code, database security, mcp server, ai coding, ai safety",
   "caption": "\"Ooh! What does this red button do?\" 🔴\n\nLet your AI look at your database, not delete it:\n\n1. Add read_only=true to the Supabase MCP link\n2. Use a test project\n3. Approve every query by hand\n\nRead-only can still read private data, so keep real customers out of it.\n\nSave this before you connect anything.\n\n#supabase #vibecoding #claudecode #aicoding #webdev",
-  "sources": ["https://supabase.com/docs/guides/ai-tools/mcp", "https://github.com/supabase/mcp"]
+  "sources": [
+    "https://supabase.com/docs/guides/ai-tools/mcp",
+    "https://github.com/supabase/mcp"
+  ],
+  "x_text": "\"Ooh! What does this red button do?\" 🔴\n\nLet your AI look at your database, not delete it:\n\n1. Add read_only=true to the Supabase MCP link\n2. Use a test project\n3. Approve every query by hand\n\n#supabase #vibecoding"
 }

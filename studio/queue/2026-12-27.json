@@ -1,5 +1,6 @@
 {
  "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep02.mp4",
  "title": "Your API key is public right now (fix it in 3 steps)",
- "caption": "Your API key might be public right now 🔑\n\nIf your app calls an AI API from the browser, anyone can read the key in the Network tab.\n\n1. Revoke the key and create a new one\n2. Call the API from a server route, with the key in a server environment variable\n3. Keep .env out of git and check the Network tab again\n\nCareful: NEXT_PUBLIC_ and VITE_ variables are sent to the browser.\n\nSave this before you ship. All keys shown are fake.\n\n#vibecoding #webdev #apikey"
+ "caption": "Your API key might be public right now 🔑\n\nIf your app calls an AI API from the browser, anyone can read the key in the Network tab.\n\n1. Revoke the key and create a new one\n2. Call the API from a server route, with the key in a server environment variable\n3. Keep .env out of git and check the Network tab again\n\nCareful: NEXT_PUBLIC_ and VITE_ variables are sent to the browser.\n\nSave this before you ship. All keys shown are fake.\n\n#vibecoding #webdev #apikey",
+ "x_text": "Your API key might be public right now 🔑\n\nIf your app calls an AI API from the browser, anyone can read the key in the Network tab.\n\n1. Revoke it, make a new one\n2. Call the API from your server\n3. Keep .env out of git\n\n#vibecoding #webdev"
 }

@@ -3,5 +3,9 @@
   "description": "If you give AI no design, it guesses, and the guesses look alike. Show it your own design with Figma's official MCP server.\n\n1. In your terminal, run:\nclaude mcp add --transport http figma https://mcp.figma.com/mcp\nThen open Claude Code, type /mcp and sign in\n2. In Figma, copy the link to one frame, not the whole page\n3. Paste the link and ask: \"Build this with my components from src/components/ui\"\n\nLimits at the time of recording: the Starter plan, and View or Collab seats, get up to 6 tool calls a month.\n\nBetter results: use components, variables and auto layout in Figma, name your layers, and compare the result with the design before you ship.\n\n#vibecoding #figma #claudecode",
   "tags": "figma mcp, vibe coding, claude code, ai design, figma to code, ui design, web development, mcp server, ai coding",
   "caption": "Three AI apps. All purple. Which one is yours? 💜\n\nNo design means the AI guesses. Show it yours:\n\n1. Connect the Figma MCP server\n2. Copy the link to ONE frame\n3. Paste it and say \"build this with my components\"\n\nFree plan: up to 6 calls a month, so choose well.\n\nFull command is in the video. Save it!\n\n#vibecoding #figma #claudecode #uidesign #webdev",
-  "sources": ["https://github.com/figma/mcp-server-guide", "https://code.claude.com/docs/en/mcp"]
+  "sources": [
+    "https://github.com/figma/mcp-server-guide",
+    "https://code.claude.com/docs/en/mcp"
+  ],
+  "x_text": "Three AI apps. All purple. Which one is yours? 💜\n\nNo design means the AI guesses. Show it yours:\n\n1. Connect the Figma MCP server\n2. Copy the link to ONE frame\n3. Say \"build this with my components\"\n\n#vibecoding #figma"
 }

@@ -1,5 +1,6 @@
 {
  "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep07.mp4",
  "title": "Zero bug reports? Your app may be crashing silently",
- "caption": "Zero bug reports! 🏆 ...or nobody told you 🐛\n\n1. Add Sentry with one wizard command\n2. Throw a test error to check it works\n3. Connect Sentry's MCP server to Claude Code\n4. Ask \"what broke today, and why?\"\n\nSave this before your next launch.\n\n#vibecoding #sentry #claudecode #nextjs #webdev"
+ "caption": "Zero bug reports! 🏆 ...or nobody told you 🐛\n\n1. Add Sentry with one wizard command\n2. Throw a test error to check it works\n3. Connect Sentry's MCP server to Claude Code\n4. Ask \"what broke today, and why?\"\n\nSave this before your next launch.\n\n#vibecoding #sentry #claudecode #nextjs #webdev",
+ "x_text": "Zero bug reports! 🏆 ...or nobody told you 🐛\n\n1. Add Sentry\n2. Throw a test error to check it works\n3. Connect it to Claude Code\n4. Ask \"what broke today, and why?\"\n\n#vibecoding #claudecode"
 }

@@ -3,5 +3,8 @@
   "description": "A rule in CLAUDE.md is something your AI reads. A hook is a command Claude Code runs every time a certain event happens.\n\n1. Ask Claude Code: \"Write a hook that formats every file you edit\"\n2. Open .claude/settings.json and read the hook before you trust it. It runs on your computer\n3. Type /hooks to check it's there, then test it with a small edit\n\nExample from the docs: a PostToolUse hook with the matcher \"Edit|Write\" that runs Prettier.\n\nA PreToolUse hook can also block an action, for example edits to your .env file. An \"Edit|Write\" matcher does not cover changes made by shell commands, so keep your other safety habits.\n\n#vibecoding #claudecode #aicoding",
   "tags": "claude code hooks, claude code, claude.md, prettier, vibe coding, ai coding, developer tools, automation, ai rules",
   "caption": "Asked nicely five times. Still not formatted. 🎣\n\nA written rule is a request. A hook runs every time.\n\n1. Ask Claude Code to write a formatting hook\n2. Read it in .claude/settings.json\n3. Check it in /hooks and test it\n\nWhat rule does your AI keep forgetting?\n\n#vibecoding #claudecode #aicoding #webdev #devtools",
-  "sources": ["https://code.claude.com/docs/en/hooks-guide"]
+  "sources": [
+    "https://code.claude.com/docs/en/hooks-guide"
+  ],
+  "x_text": "Asked nicely five times. Still not formatted. 🎣\n\nA written rule is a request. A hook runs every time. Ask Claude Code to write a formatting hook, read it, then test it.\n\nWhat rule does your AI keep forgetting?\n\n#vibecoding #claudecode"
 }

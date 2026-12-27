@@ -7,5 +7,6 @@
     "https://supabase.com/docs/guides/database/postgres/row-level-security",
     "https://supabase.com/docs/guides/getting-started/api-keys",
     "https://supabase.com/docs/guides/api/securing-your-api"
-  ]
+  ],
+  "x_text": "Anyone can read your database. Even this duck 🦆\n\nThe Supabase public key is meant to be public. Row Level Security is the lock.\n\n1. Enable RLS on every exposed table\n2. Add a policy\n3. Test it signed out\n\n#supabase #vibecoding"
 }

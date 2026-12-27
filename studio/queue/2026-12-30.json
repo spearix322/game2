@@ -1,5 +1,6 @@
 {
  "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep05.mp4",
  "title": "Why your AI forgets your project every session",
- "caption": "You told your AI yesterday. Today it asks again 🤦\n\nEach session starts fresh, so write your rules down once:\n\n1. Type /init to create CLAUDE.md\n2. Add your tools, tests and no-go areas\n3. When it slips, say \"add this to CLAUDE.md\"\n\nKeep it under 200 lines.\n\nWhat is rule number one in yours?\n\n#vibecoding #claudecode #aicoding #webdev #devtips"
+ "caption": "You told your AI yesterday. Today it asks again 🤦\n\nEach session starts fresh, so write your rules down once:\n\n1. Type /init to create CLAUDE.md\n2. Add your tools, tests and no-go areas\n3. When it slips, say \"add this to CLAUDE.md\"\n\nKeep it under 200 lines.\n\nWhat is rule number one in yours?\n\n#vibecoding #claudecode #aicoding #webdev #devtips",
+ "x_text": "You told your AI yesterday. Today it asks again 🤦\n\nEach session starts fresh. Type /init in Claude Code, write your rules down once, and keep the file short.\n\nWhat is rule number one in yours?\n\n#vibecoding #claudecode"
 }
