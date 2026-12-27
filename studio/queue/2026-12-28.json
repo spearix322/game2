@@ -1,0 +1,5 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep03.mp4",
+ "title": "Anyone can read your database (Supabase RLS fix)",
+ "caption": "Anyone can read your database. Even this duck 🦆\n\nThe Supabase public key is meant to be public. Row Level Security is the lock.\n\n1. Enable RLS on every exposed table\n2. Add a policy, so users see only their own rows\n3. Test it signed out, then as a second user\n\nSave this and check your tables today.\n\n#supabase #vibecoding #webdev"
+}

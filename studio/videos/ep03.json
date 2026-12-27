@@ -1,0 +1,11 @@
+{
+  "title": "Anyone can read your database (Supabase RLS fix)",
+  "description": "The Supabase public key (publishable or anon) is meant to be public. The lock is Row Level Security. If a table in an exposed schema has RLS turned off, and the public role has access to it, anyone with that key can read it.\n\nThe fix:\n1. Enable Row Level Security on every table in an exposed schema:\nalter table notes enable row level security;\n2. Add a policy, so signed-in users see only their own rows:\ncreate policy \"own notes\" on notes for select to authenticated using ( (select auth.uid()) = user_id );\n3. Test it signed out, then as a second user. Nobody should see a stranger's rows.\n\nGood to know: this policy covers reading only. Add separate policies for insert, update and delete, and revoke grants that your app does not need. Never put the secret or service_role key in the browser, because it bypasses RLS.\n\nThe data and key in this video are fake.\n\n#supabase #vibecoding #webdev",
+  "tags": "supabase, row level security, supabase rls, vibe coding, database security, postgres, anon key, publishable key, web security, ai coding",
+  "caption": "Anyone can read your database. Even this duck 🦆\n\nThe Supabase public key is meant to be public. Row Level Security is the lock.\n\n1. Enable RLS on every exposed table\n2. Add a policy, so users see only their own rows\n3. Test it signed out, then as a second user\n\nSave this and check your tables today.\n\n#supabase #vibecoding #webdev",
+  "sources": [
+    "https://supabase.com/docs/guides/database/postgres/row-level-security",
+    "https://supabase.com/docs/guides/getting-started/api-keys",
+    "https://supabase.com/docs/guides/api/securing-your-api"
+  ]
+}
