@@ -1,0 +1,7 @@
+{
+  "title": "Stop typing the same prompt. Make it a skill",
+  "description": "If you send the same long prompt every day, turn it into a skill in Claude Code and call it by name.\n\n1. Tell Claude Code: \"Turn this prompt into a skill called check\"\n2. Open .claude/skills/check/SKILL.md. A short description goes on top, your instructions go below. Fix anything that's wrong\n3. Next time, type /check\n\nCommit the .claude/skills folder and your team gets the skill too. For a skill you want in all your projects, use ~/.claude/skills instead.\n\nClaude can also load a skill on its own when the description fits. For actions you want to start yourself, such as a deploy, set disable-model-invocation: true.\n\nThe results on screen are an example.\n\n#vibecoding #claudecode #aicoding",
+  "tags": "claude code skills, claude skills, skill.md, claude code, vibe coding, ai coding, prompts, developer productivity, slash commands",
+  "caption": "Same prompt. Tenth time today. 🦜\n\nTurn it into a skill:\n\n1. Tell Claude Code: \"turn this prompt into a skill called check\"\n2. Read and fix SKILL.md\n3. Type /check\n\nWhich prompt do you send every day?\n\n#vibecoding #claudecode #aicoding #productivity #webdev",
+  "sources": ["https://code.claude.com/docs/en/skills"]
+}
