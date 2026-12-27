@@ -1,0 +1,14 @@
+{
+  "title": "Your API key is public right now (fix it in 3 steps)",
+  "description": "If your app calls an AI or payment API straight from the browser, anyone can open DevTools, click the Network tab and read your secret key.\n\nThe fix:\n1. Revoke the leaked key first, then create a new one.\n2. Move the call to a server route or function, and keep the key in a server environment variable.\n3. Keep .env files out of git, then check the Network tab again. The key should be gone.\n\nBeware: variables that start with NEXT_PUBLIC_ (Next.js) or VITE_ (Vite) are bundled into the code sent to the browser. Never put a secret in them.\n\nGood to know: .gitignore does not remove a key that was already committed, so revoke it. Your new server route is public too, so add login checks and rate limits.\n\nAll keys in this video are fake.\n\n#vibecoding #webdev #apikey",
+  "tags": "api key security, vibe coding, leaked api key, environment variables, nextjs, vite, devtools, web security, ai coding, claude code",
+  "caption": "Your API key might be public right now 🔑\n\nIf your app calls an AI API from the browser, anyone can read the key in the Network tab.\n\n1. Revoke the key and create a new one\n2. Call the API from a server route, with the key in a server environment variable\n3. Keep .env out of git and check the Network tab again\n\nCareful: NEXT_PUBLIC_ and VITE_ variables are sent to the browser.\n\nSave this before you ship. All keys shown are fake.\n\n#vibecoding #webdev #apikey",
+  "sources": [
+    "https://nextjs.org/docs/app/guides/environment-variables",
+    "https://nextjs.org/docs/app/getting-started/route-handlers",
+    "https://vite.dev/guide/env-and-mode",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools",
+    "https://docs.stripe.com/keys-best-practices",
+    "https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety"
+  ]
+}
