@@ -1,0 +1,7 @@
+{
+  "title": "Why your AI forgets your project every session",
+  "description": "Every Claude Code session starts with a fresh context window. If you keep repeating the same rules, put them in one file: CLAUDE.md.\n\n1. Type /init. Claude Code looks at your project and writes a starter CLAUDE.md (if you already have one, it suggests improvements)\n2. Add your own rules: which tools to use, how to run tests, what to never touch\n3. When it gets something wrong, say: \"add this to CLAUDE.md\"\n\nKeep it under about 200 lines. Claude Code also has auto memory, which saves its own notes, but CLAUDE.md is the one you write and share through git.\n\nGood to know: CLAUDE.md is guidance, not a lock. Rules that must never be broken need a hook.\n\n#vibecoding #claudecode #aicoding",
+  "tags": "claude.md, claude code, vibe coding, ai coding, claude code tips, context window, developer tools, programming tips",
+  "caption": "You told your AI yesterday. Today it asks again 🤦\n\nEach session starts fresh, so write your rules down once:\n\n1. Type /init to create CLAUDE.md\n2. Add your tools, tests and no-go areas\n3. When it slips, say \"add this to CLAUDE.md\"\n\nKeep it under 200 lines.\n\nWhat is rule number one in yours?\n\n#vibecoding #claudecode #aicoding #webdev #devtips",
+  "sources": ["https://code.claude.com/docs/en/memory"]
+}
