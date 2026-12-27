@@ -1,0 +1,5 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep11.mp4",
+ "title": "Your AI keeps ignoring your rules? Use a hook",
+ "caption": "Asked nicely five times. Still not formatted. 🎣\n\nA written rule is a request. A hook runs every time.\n\n1. Ask Claude Code to write a formatting hook\n2. Read it in .claude/settings.json\n3. Check it in /hooks and test it\n\nWhat rule does your AI keep forgetting?\n\n#vibecoding #claudecode #aicoding #webdev #devtools"
+}
