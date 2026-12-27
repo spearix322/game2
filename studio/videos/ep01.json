@@ -1,0 +1,7 @@
+{
+  "title": "Your AI Is Coding Blind. Fix It With 1 Command",
+  "description": "Your AI says the button works. It has never seen your app. Give Claude Code a real browser with Playwright MCP:\n\n1. Run: claude mcp add playwright npx @playwright/mcp@latest\n2. Start Claude Code, type /mcp and check that it says connected\n3. Ask: \"Open localhost:3000, click Sign up, read the console and fix what breaks\"\n\nUse a test account, never your real passwords.\n\n#vibecoding #claudecode #shorts",
+  "tags": "vibe coding,claude code,playwright mcp,mcp server,ai coding,web development",
+  "caption": "Your AI has never seen your app 👀 One command gives it a real browser:\n\nclaude mcp add playwright npx @playwright/mcp@latest\n\nSave this for your next bug.\n\n#vibecoding #claudecode #aicoding #webdev #buildinpublic",
+  "sources": ["https://github.com/microsoft/playwright-mcp", "https://code.claude.com/docs/en/mcp"]
+}

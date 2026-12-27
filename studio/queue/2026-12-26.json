@@ -1,0 +1,5 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep01.mp4",
+ "title": "Your AI Is Coding Blind. Fix It With 1 Command",
+ "caption": "Your AI has never seen your app 👀 One command gives it a real browser:\n\nclaude mcp add playwright npx @playwright/mcp@latest\n\nSave this for your next bug.\n\n#vibecoding #claudecode #aicoding #webdev #buildinpublic"
+}
