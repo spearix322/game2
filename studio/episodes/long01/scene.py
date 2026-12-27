@@ -50,11 +50,12 @@ M=dict(skin=mat('skin','#f0b088',.45,.15,sss=.25),blush=mat('blush','#ef7f74',.5
  desk=mat('desk','#a8683a',.45,.3),wall=mat('wall','#6f7fb5',.9,0),wall2=mat('wall2','#5a3f9e',.8,0),cream=mat('cream','#f3ead8',.6,.1),ink=mat('ink','#181428',.5,.1),
  lamp=mat('lamp','#f0b93a',.35,.6),bulb=mat('bulb','#ffd9a0',em=14),metal=mat('metal','#22202e',.3,.6),glow=mat('glow','#ffd45e',em=5),neon=mat('neon','#ff4fa0',em=5),mug=mat('mug','#3b63d8',.3,.7),leaf=mat('leaf','#3f9a55',.5,.3),specs=mat('specs','#1b1830',.2,.9))
 bump(M['hood'],'knit',14,.35);bump(M['hood2'],'knit',18,.4);bump(M['hair'],'hair',5,.5,.03);bump(M['desk'],'wood',2.2,.12);bump(M['slat'],'wood',3,.15);bump(M['drk'],'wood',2,.1);bump(M['wall'],'noise',30,.08)
+WIDE=os.environ.get('ASPECT')=='16x9'
 # ---- set
 MW=[]
-box('desk',M['desk'],None,(1.6,0,-.1),(9,2.6,.2),.06)
-box('wall',M['wall'],None,(1.6,3.6,2),(14,.2,9),0)
-box('floor',M['ink'],None,(1.6,1,-2.5),(14,8,.1),0)
+box('desk',M['desk'],None,(1.6,0,-.1),(16 if WIDE else 9,2.6,.2),.06)
+box('wall',M['wall'],None,(1.6,3.6,2),(34 if WIDE else 14,.2,9),0)
+box('floor',M['ink'],None,(1.6,1,-2.5),(34 if WIDE else 14,8,.1),0)
 WM=bpy.data.materials.new('win');WM.use_nodes=True;wn=WM.node_tree;wn.nodes.clear();wa=wn.nodes.new('ShaderNodeTexImage');wb=wn.nodes.new('ShaderNodeTexImage');wx=wn.nodes.new('ShaderNodeMixRGB');we=wn.nodes.new('ShaderNodeEmission');wo=wn.nodes.new('ShaderNodeOutputMaterial')
 wn.links.new(wa.outputs[0],wx.inputs[1]);wn.links.new(wb.outputs[0],wx.inputs[2]);wn.links.new(wx.outputs[0],we.inputs[0]);wn.links.new(we.outputs[0],wo.inputs[0])
 WIN=emp('win',None,(-1.12,3.46,2.45));bpy.ops.mesh.primitive_plane_add(size=1);reg(bpy.context.object,'wv',None,WIN,(0,-.03,0),(math.pi/2,0,0),(1.7,2.3,1)).data.materials.append(WM)
@@ -67,8 +68,8 @@ M.update(led=mat('led','#ffc27a',em=9),wire=mat('wire','#2a2438',.6,0),strip=mat
 for k in range(17):
     q_=k/16*4-2;x_=-2.6+k*.36;z_=3.62-.16*(1-((k%4)-2)**2/4);sph('led',M['led'],None,(x_,3.2,z_),(.04,.04,.05),seg=16)
     if k<16: x2=x_+.36;z2=3.62-.16*(1-(((k+1)%4)-2)**2/4);d_=V((x2-x_,0,z2-z_));o_=cyl('w_',M['wire'],None,(x_+.18,3.2,(z_+z2)/2+.03),.008,d_.length,bev=0);o_.rotation_euler=(0,math.atan2(d_.x,d_.z),0)
-box('front',M['drk'],None,(1.6,-1.1,-1.35),(9,.08,2.3),.02)
-for k in range(8): box('drw',M['desk'],None,(-2.2+1.25*k,-1.16,-.75),(1.1,.05,.75),.04);sph('knb',M['lamp'],None,(-2.2+1.25*k,-1.22,-.75),(.05,.05,.05),seg=20)
+box('front',M['drk'],None,(1.6,-1.1,-1.35),(16 if WIDE else 9,.08,2.3),.02)
+for k in range(-3 if WIDE else 0,11 if WIDE else 8): box('drw',M['desk'],None,(-2.2+1.25*k,-1.16,-.75),(1.1,.05,.75),.04);sph('knb',M['lamp'],None,(-2.2+1.25*k,-1.22,-.75),(.05,.05,.05),seg=20)
 for z in(1.55,): 
     box('shelf',M['desk'],None,(4.4,3.2,z+1.3),(2.6,.55,.09),.02)
 random.seed(4)
@@ -197,10 +198,24 @@ CD=emp('cd',DH,(0,-.23,-.045));box('cd1',M['btnb'],CD,(0,0,0),(.26,.012,.16),.01
 # sign
 SG=emp('sign',bb,(0,-.06,1.03));box('sgb',M['cream'],SG,(0,0,0),(1.02,.04,.33),.03);SGT=txt('sgt','X',M['ink'],SG,(0,-.026,0),.135)
 ZZ=[txt('zz','Z',M['white'],None,(0,0,0),.16) for _ in range(3)]
+MAXO=[MX]+[o for s_ in(-1,1) for o in [arm[s_][k] for k in(0,1,2,3,5)]+[arm[s_][4][0]]]
 def show(o,v):
     for c in [o]+list(o.children_recursive): c.hide_render=not v
 ID={l['id']:k for k,l in enumerate(LN)}
 def WS(n,w,k=0): return [x[1] for x in LN[ID[n]]['words'] if x[0].lower().strip('.,!?')==w][k]
+if WIDE:   # extra set dressing for the horizontal cut
+    M.update(p1=mat('p1','#ff8a5c',.6,.1),p2=mat('p2','#ffd36e',.6,.1),p3=mat('p3','#4b5fd0',.6,.1),p4=mat('p4','#2f2a55',.6,.1))
+    for x_,z_,bgc,cc in((-3.55,2.75,'p4','p1'),(-4.75,2.45,'p1','p2')):
+        PF=emp('pf',None,(x_,3.45,z_));box('pf1',M['cream'],PF,(0,0,0),(.98,.08,1.28),.03);box('pf2',M[bgc],PF,(0,-.045,0),(.84,.01,1.14),.004)
+        cyl('pf3',M[cc],PF,(.1,-.055,.18),.2,.01,(math.pi/2,0,0),bev=0)
+        for k,c_ in enumerate(('p3','p2') if bgc=='p4' else ('p4','p3')): box('pf4',M[c_],PF,(0,-.056-.004*k,-.33-.12*k),(.84,.006,.24-.05*k),.003)
+    for k in range(9):
+        x_=-2.96-k*.36;z_=3.62-.16*(1-(((k+3)%4)-2)**2/4);sph('led',M['led'],None,(x_,3.2,z_),(.04,.04,.05),seg=16)
+        x2=x_+.36;z2=3.62-.16*(1-(((k+2)%4)-2)**2/4) if k else 3.62-.16*(1-(0-2)**2/4);d_=V((x2-x_,0,z2-z_));o_=cyl('w_',M['wire'],None,(x_+.18,3.2,(z_+z2)/2+.03),.008,d_.length,bev=0);o_.rotation_euler=(0,math.atan2(d_.x,d_.z),0)
+    BKS=emp('bks',None,(-2.25,.45,0))
+    for k,(c_,w_) in enumerate((('p3',.62),('p1',.56),('cream',.6),('b1',.5))): box('bk2',M[c_],BKS,(.03*(-1)**k,0,.05+.095*k),(w_,.42,.085),.02,(0,0,.12*(-1)**k))
+    cyl('pen',M['mug'],BKS,(-.75,-.1,.14),.12,.28)
+    for k,c_ in enumerate(('p2','red','b1')): cyl('pen2',M[c_],BKS,(-.75+.04*(k-1),-.1,.33),.018,.36,(.12*(k-1),.15*(k-1),0),bev=.003)
 # ---- MONITOR set
 MO=emp('mon',None,(4.3,.55,0));box('mf',M['metal'],MO,(0,0,1.36),(1.78,.12,1.78),.06);cyl('ms',M['metal'],MO,(0,.1,.25),.07,.5);cyl('mb',M['metal'],MO,(0,.05,.03),.4,.06)
 for a_,b_,c_,d_ in((0,.86,1.7,.03),(0,-.86,1.7,.03),(.86,0,.03,1.7),(-.86,0,.03,1.7)): box('strip',M['strip'],MO,(a_,.14,1.36+b_),(c_,.03,d_),0)
@@ -209,7 +224,7 @@ sm=bpy.data.materials.new('scr');sm.use_nodes=True;nt=sm.node_tree;nt.nodes.clea
 KB=emp('kb',None,(4.3,-.55,0));box('kb1',M['metal'],KB,(0,0,.03),(1.25,.42,.05),.02,(.05,0,0))
 for r_ in range(4):
     for c_ in range(12): box('key',M['cream'] if (r_,c_) not in((0,0),(2,11),(3,5)) else M['bot'],KB,(-.55+.1*c_,.14-.095*r_,.065+.005*(1.5-r_)),(.082,.078,.03),.01,seg=2)
-box('mpad',M['ink'],None,(5.25,-.55,.012),(.5,.5,.02),.01);sph('ms_',M['white'],None,(5.25,-.55,.05),(.085,.13,.05))
+box('mpad',M['ink'],None,(5.25,-.55,.012),(.5,.5,.02),.01);MSE=sph('ms_',M['white'],None,(5.25,-.55,.05),(.085,.13,.05));MSP=bpy.data.objects.get('mpad') or [o for o in bpy.data.objects if o.name.startswith('mpad')][0]
 for k,(c_,x_,z_) in enumerate((('b0',3.05,1.75),('pink',3.12,1.38),('b1',5.5,1.7))): box('stk',M[c_],None,(x_,3.47,z_+.4),(.3,.02,.3),.004,(0,.08*(k-1),0))
 # ---- lights
 def area(n,loc,tgt,sz):
@@ -314,10 +329,14 @@ def pose(f):
         mid=(sho+g)/2+V((s*(.2 if ges!='head' else .42),.05,-.18));ua,fa,el,so,(H,fs,th),cu=arm[s];setlimb(ua,sho,mid);setlimb(fa,mid,g);el.location=mid;so.location=sho;d=(g-mid).normalized();H.location=g;H.rotation_quaternion=d.to_track_quat('Z','Y');cu.location=g
         for n_,fg in enumerate(fs): c_=curl+.12*math.sin(t*3+n_)*a;c_=0 if ges=='point' and n_==1 else c_;fg.rotation_euler=(1.7*c_,(n_-1.5)*.13*(1-curl),0)
     # Bot
-    side=1 if not S_ else (-1 if SC_SIDE.get(sh) else 1)
+    side=1 if not S_ or WIDE else (-1 if SC_SIDE.get(sh) else 1)
     if S_: BT.location=(4.3-.42*side,-1.0,0);BT.scale=(.72,)*3;BT.rotation_euler=(0,0,.3*side)
     else: BT.location=(-.38,-.45,0);BT.scale=(1,)*3;BT.rotation_euler=(0,0,.0)
     show(PL,not S_)
+    if WIDE:
+        show(MO,S_);show(KB,S_);MSE.hide_render=MSP.hide_render=not S_
+        [show(o_,not S_) for o_ in MAXO]
+        if S_: BT.location=(2.62,-.25,0);BT.scale=(.98,)*3;BT.rotation_euler=(0,0,.32)
     a=1 if bt_ else 0;o,wd=mouth('bot',t);hop=0;hp=d_ in('a2','a1','e1','h4','f5','b2','c1','h5','s_recap') or sh=='s_recap'
     if d_ in('f5','h4'): v=u-.5;hop=.16*abs(math.sin(v/.4*math.pi))*(0<v<.8)
     if d_=='h5': v=t-l['t1']-.15;hop=.16*abs(math.sin(v/.4*math.pi))*(0<v<1.2)
@@ -413,6 +432,15 @@ def pose(f):
         else: c=V((-.15+.45*P,-5.0+.35*P,1.75-.1*P));g=V((-.22,1.2,1.5));f_=40;fd=V((0,.5,1))
     else:
         c=V((4.3+(.28 if side>0 else -.28),-4.6,1.16));g=V((4.3,.4,1.0));f_=43.5;fd=V((4.2,.25,1.2))
+    if WIDE:
+        if S_: k_=(SS.index(sh)%3-1)*.2;c=V((3.5+k_,-4.35,1.12));g=V((3.5,.4,.95));f_=56;fd=V((3.9,.3,1.2))
+        elif sh=='max':
+            c.y+=.12;g.z-=.10;c.z-=.03
+            if hdk: c.y-=.12;g.z+=.10
+        elif sh=='bot': g.z-=.19;c.z+=.06;g.x+=.10
+        elif sh=='two': g.z-=.33;g.x+=.12;c.y+=.2
+        elif d_=='o1': g.x+=.05;g.z-=.06;c.y+=.25
+        else: c.x-=.55;g.x-=.75;g.z-=.28;c.y+=.55
     cam.location=c;cam.rotation_euler=(g-c).to_track_quat('-Z','Y').to_euler();cam.data.lens=f_;cam.data.dof.focus_distance=(fd-c).length;cam.data.dof.aperture_fstop=5 if S_ else 2.8 if sh in('max','bot') else 4.5
     if not S_: cam.location+=V((.006*math.sin(t*1.3),0,.006*math.sin(t*1.7+1)))
     return sh
@@ -435,11 +463,12 @@ def region(sh):
             for z in(-.03,1.12): p=WC(sc,cam,BT.matrix_world@V((x,y,z)));xs.append(p.x);ys.append(p.y)
     return max(0,min(xs)),min(1,max(xs)),max(0,min(ys)),min(1,max(ys))
 N=int(tl['dur']*FPS);A=sys.argv[1] if len(sys.argv)>1 else 'all'
+PX,PY=(1920,1080) if WIDE else (1080,1920)
 CW,CH=(int(v) for v in os.environ.get('RES','720x1280').split('x'));SPP=int(os.environ.get('SPP',10))
 def rend(f,p,plate=False):
     sh=pose(f);rd.use_border=False
     if sh[0]=='s':
-        if plate: setq(int(os.environ.get('PSPP',48)),'HIGH');rd.resolution_x,rd.resolution_y=1080,1920;[setattr(c,'hide_render',True) for c in [BT]+list(BT.children_recursive)]
+        if plate: setq(int(os.environ.get('PSPP',48)),'HIGH');rd.resolution_x,rd.resolution_y=PX,PY;[setattr(c,'hide_render',True) for c in [BT]+list(BT.children_recursive)]
         else:
             setq(SPP,'FAST');rd.resolution_x,rd.resolution_y=int(CW*1.125),int(CH*1.125);a,b,c,d=region(sh);rd.use_border=True;rd.use_crop_to_border=True;rd.border_min_x,rd.border_max_x,rd.border_min_y,rd.border_max_y=a,b,c,d
     else: setq(SPP,'FAST');rd.resolution_x,rd.resolution_y=CW,CH
@@ -450,7 +479,7 @@ if A=='plates':
         if l['shot'][0]!='s': continue
         f=int((l['t0']+.5)*FPS);p=S+f"w/pl/{l['shot']}.png";s0=time.time()
         if not os.path.exists(p) or 'PSPP' in os.environ: rend(f,p,True)
-        pose(f);rd.resolution_x,rd.resolution_y=1080,1920;reg_=region(l['shot']);cs=[WC(sc,cam,scr.matrix_world@V((x*.82,y*.82,0))) for x,y in((-1,1),(1,1),(1,-1),(-1,-1))];G[l['shot']]=dict(reg=reg_,scr=[(c.x*1080,(1-c.y)*1920) for c in cs]);print(l['shot'],round(time.time()-s0,1),flush=True)
+        pose(f);rd.use_border=False;rd.resolution_x,rd.resolution_y=PX,PY;reg_=region(l['shot']);cs=[WC(sc,cam,scr.matrix_world@V((x*.82,y*.82,0))) for x,y in((-1,1),(1,1),(1,-1),(-1,-1))];G[l['shot']]=dict(reg=reg_,scr=[(c.x*PX,(1-c.y)*PY) for c in cs]);print(l['shot'],round(time.time()-s0,1),flush=True)
         json.dump(G,open(S+'w/geo.json','w'))
 else:
     ALL=A=='all';out=os.environ.get('OUT',S+'w/fr/');os.makedirs(out,exist_ok=True)
