@@ -1,0 +1,5 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep04.mp4",
+ "title": "Your AI codes with OLD docs. Give it new ones",
+ "caption": "Your AI may be coding from old docs 📚\n\nIts training stopped. Your libraries kept updating.\n\n1. Run: npx ctx7 setup\n2. Sign in and pick your agent\n3. Ask like normal and add \"use context7\"\n\nTell it your version, and still run your tests.\n\nSave this for your next project.\n\n#vibecoding #claudecode #nextjs #aicoding #webdev"
+}
