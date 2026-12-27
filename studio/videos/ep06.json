@@ -1,0 +1,7 @@
+{
+  "title": "One prompt broke my whole app. Do this first",
+  "description": "Before you send a big prompt, make a save point, like before a boss fight in a game.\n\n1. Save: git add . then git commit -m \"login works\" (first time in a project: git init)\n2. Broke it? git restore . brings back the committed version of your tracked files\n3. In Claude Code, type /rewind and pick an earlier prompt to restore code, conversation or both\n\nCareful: git restore . throws away edits you did not commit, and new files stay in place. /rewind does not track files changed only by terminal commands, so it does not replace git.\n\nBefore your first commit, add .env to .gitignore so your keys stay out of git.\n\n#vibecoding #git #claudecode",
+  "tags": "git for beginners, git restore, git commit, claude code rewind, vibe coding, undo ai changes, ai coding, claude code, web development",
+  "caption": "It worked five minutes ago... then came one more prompt 💥\n\nMake a save point first:\n\n1. git add . + git commit\n2. Broke it? git restore .\n3. In Claude Code: /rewind\n\nCareful: git restore . deletes edits you did not commit.\n\nSend this to someone who never commits.\n\n#vibecoding #git #claudecode #aicoding #webdev",
+  "sources": ["https://code.claude.com/docs/en/checkpointing", "https://git-scm.com/docs/git-restore"]
+}
