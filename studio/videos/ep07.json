@@ -1,0 +1,7 @@
+{
+  "title": "Zero bug reports? Your app may be crashing silently",
+  "description": "No bug reports does not mean no bugs. Error monitoring tells you when something breaks, even if your users say nothing.\n\n1. Add Sentry. In a Next.js app, run: npx @sentry/wizard@latest -i nextjs\n2. Open localhost:3000/sentry-example-page, throw the sample error and check that it shows up in Sentry\n3. Connect Sentry to Claude Code:\nclaude mcp add --transport http sentry https://mcp.sentry.dev/mcp\nThen type /mcp and sign in\n4. Ask: \"What broke today, and why?\"\n\nCheck the fix yourself before you ship it, and set Sentry's data settings so private user data is not collected.\n\nThe error on screen is an example.\n\n#vibecoding #sentry #claudecode",
+  "tags": "sentry, error monitoring, sentry mcp, nextjs, vibe coding, claude code, debugging, web development, mcp server",
+  "caption": "Zero bug reports! 🏆 ...or nobody told you 🐛\n\n1. Add Sentry with one wizard command\n2. Throw a test error to check it works\n3. Connect Sentry's MCP server to Claude Code\n4. Ask \"what broke today, and why?\"\n\nSave this before your next launch.\n\n#vibecoding #sentry #claudecode #nextjs #webdev",
+  "sources": ["https://docs.sentry.io/platforms/javascript/guides/nextjs/", "https://github.com/getsentry/sentry-mcp"]
+}
