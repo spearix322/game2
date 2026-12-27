@@ -1,0 +1,7 @@
+{
+  "title": "Your AI graded its own homework. Add a reviewer",
+  "description": "The same chat that wrote your code is a weak judge of it. Give the review to a separate subagent with its own context window.\n\n1. Ask Claude Code: \"Create a subagent called code-reviewer\"\n2. Open .claude/agents/code-reviewer.md and set tools: Read, Grep, Glob. It can look at your code, but it can't edit it\n3. After each feature, say: \"Use the code-reviewer agent\"\n\nIt lists problems, you decide what to fix. A reviewer can miss things and can be wrong, so still run your tests.\n\nThe findings on screen are an example.\n\n#vibecoding #claudecode #codereview",
+  "tags": "claude code subagents, subagents, code review, ai code review, claude code, vibe coding, ai agents, ai coding, developer tools",
+  "caption": "\"I graded my own homework. A+!\" 📝🤖\n\nGive your AI a second pair of eyes:\n\n1. Create a code-reviewer subagent in Claude Code\n2. Give it only Read, Grep and Glob\n3. Call it after every feature\n\nDo you let your AI check its own code?\n\n#vibecoding #claudecode #codereview #aiagents #webdev",
+  "sources": ["https://code.claude.com/docs/en/sub-agents"]
+}
