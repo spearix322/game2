@@ -247,7 +247,7 @@ w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;bg=next(n for n in w.node
 def emis(m,v): next(x for x in m.node_tree.nodes if x.type=='BSDF_PRINCIPLED').inputs['Emission Strength'].default_value=v
 LS=[None]
 def light(t):
-    j=max(k for k,(n,a) in enumerate(CHS) if t>=a-1e-6);n,a=CHS[j];p=CHS[j-1][0] if j else n;x=ease((t-a-.1)/1.1) if j else 1
+    j=max(k for k,(n,a) in enumerate(CHS) if t>=a-1e-6);n,a=CHS[j];p=CHS[j-1][0] if j else n;x=ease((t-a-.1)/1.1) if j and n not in('c3','c4') else 1
     key=(n,p,round(x,3))
     if n=='o': key+=(round(t,2),)
     if key==LS[0]: return
