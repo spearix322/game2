@@ -1,0 +1,11 @@
+{
+ "title": "Hit your Claude limit by 10 AM? 5 commands to fix it",
+ "description": "Your limit runs out faster in long chats, because the whole conversation goes along with every message.\n\n5 Claude Code commands that help it last:\n\n1. /usage: see what uses your limit\n2. /mcp: turn off tools you don't use\n3. /clear: new task, fresh chat. Your files stay\n4. /compact: same task, long chat. Keeps a short summary\n5. /model: a smaller model for easy jobs\n\nGood to know: repeated history is often cached, so it costs less than new text, but it still counts. /compact has to read the chat once to summarize it, so use it before the chat gets huge. The bars in the video are an example, yours will look different.\n\nWhat ate your limit? Tell me in the comments.\n\n#claudecode #vibecoding #aicoding",
+ "tags": "claude code usage limit, claude limit reached, claude code, claude code tips, vibe coding, ai coding, save tokens, reduce token usage, context window",
+ "caption": "You typed \"thanks\". Your AI re-read the whole chat 😭\n\n5 Claude Code commands that make your limit last:\n\n1. /usage → see what eats it\n2. /mcp → turn off tools you don't use\n3. /clear → new task, fresh chat\n4. /compact → long chat, short summary\n5. /model → smaller model for easy jobs\n\nSave this before your next limit 🔖\nAnd tell me: what ate yours?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://code.claude.com/docs/en/costs",
+  "https://code.claude.com/docs/en/commands"
+ ],
+ "x_text": "You typed \"thanks\". Your AI re-read the whole chat 😭\n\nMake your Claude limit last:\n\n/usage → see what eats it\n/mcp → unused tools off\n/clear → new task\n/compact → long chat\n/model → easy job, smaller model\n\nWhat ate yours?\n\n#claudecode #vibecoding"
+}
