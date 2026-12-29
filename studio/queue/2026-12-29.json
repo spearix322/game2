@@ -1,6 +1,6 @@
 {
- "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep04.mp4",
- "title": "Your AI codes with OLD docs. Give it new ones",
- "caption": "Your AI may be coding from old docs 📚\n\nIts training stopped. Your libraries kept updating.\n\n1. Run: npx ctx7 setup\n2. Sign in and pick your agent\n3. Ask like normal and add \"use context7\"\n\nTell it your version, and still run your tests.\n\nSave this for your next project.\n\n#vibecoding #claudecode #nextjs #aicoding #webdev",
- "x_text": "Your AI may be coding from old docs 📚\n\n1. Run: npx ctx7 setup\n2. Sign in and pick your agent\n3. Ask like normal and add \"use context7\"\n\nTell it your version, and still run your tests.\n\n#vibecoding #claudecode"
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep16.mp4",
+ "title": "Hit your Claude limit by 10 AM? 5 commands to fix it",
+ "caption": "You typed \"thanks\". Your AI re-read the whole chat 😭\n\n5 Claude Code commands that make your limit last:\n\n1. /usage → see what eats it\n2. /mcp → turn off tools you don't use\n3. /clear → new task, fresh chat\n4. /compact → long chat, short summary\n5. /model → smaller model for easy jobs\n\nSave this before your next limit 🔖\nAnd tell me: what ate yours?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "You typed \"thanks\". Your AI re-read the whole chat 😭\n\nMake your Claude limit last:\n\n/usage → see what eats it\n/mcp → unused tools off\n/clear → new task\n/compact → long chat\n/model → easy job, smaller model\n\nWhat ate yours?\n\n#claudecode #vibecoding"
 }
