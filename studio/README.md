@@ -29,3 +29,7 @@
 - Each episode needs its own story, screens, and at least one new prop, set change or gag, so the series is not one repeated template.
 - No real people, no copied characters, no copyrighted music. Never show real keys or passwords.
 - Before the full render look at test frames from every shot; after it check the finished video (contact sheet, duration, audio level near -14 LUFS).
+
+## Fast 45-second format (episodes 17+)
+`fast/` holds the shared code, `episodes/epNN/` only the script (`ep.py`), props, screens and sound cues.
+`STUDIO_WORK=<dir with b/ t/ models/ w/win_*.png> fast/fast.sh epNN prep | render | finish <out.mp4>`; a stopped render continues where it was.

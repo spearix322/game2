@@ -1,0 +1,11 @@
+{
+ "title": "One user, a $900 AI bill? Set these limits first",
+ "description": "If your app has an AI feature with no limits, one user can keep asking all night, and you pay for every answer.\n\nBefore you launch:\n\n1. Set a monthly spend limit at your AI provider\n2. Limit messages per user, per day\n3. Login before AI\n4. Check the limit on your server, not in the browser\n5. Cap the answer length (for example max_tokens)\n\nGood to know: names and places of these settings differ between providers, and with some of them a budget only sends an alert and does not stop requests. Check yours. When a hard limit is reached, your AI feature stops too. The $900 story is a made-up example.\n\nWhat was your worst surprise bill?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "ai api bill, api spend limit, rate limit per user, max_tokens, vibe coding, ai coding, claude api, ai app cost, launch checklist",
+ "caption": "One user. One night. $900 😱\n\nBefore you put AI in your app:\n\n1. Monthly spend limit at your provider\n2. Daily limit per user\n3. Login before AI\n4. Check it on the server\n5. Shorter answers (max_tokens)\n\nSave this before you launch 🔖\nWhat was your worst surprise bill?\n\n(The story is made up. The risk is not.)\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://platform.claude.com/docs/en/api/rate-limits",
+  "https://support.claude.com/en/articles/9796807-create-and-manage-workspaces-in-the-claude-console"
+ ],
+ "x_text": "One user. One night. $900 AI bill 😱\n\nBefore you launch:\n\n1. Monthly spend limit\n2. Daily limit per user\n3. Login before AI\n4. Check it on the server\n5. Cap answer length\n\nYour worst surprise bill?\n\n#claudecode #vibecoding"
+}

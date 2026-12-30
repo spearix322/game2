@@ -1,0 +1,11 @@
+{
+ "title": "AI says \"fixed\" but the bug is back? Do this",
+ "description": "Your AI says \"it's fixed\". You test it. Still broken, and now there is a second bug. That's the fix loop: every new guess sits on top of the last one.\n\n4 steps out of it in Claude Code:\n\n1. Two bad fixes? Stop. Type /rewind and go back before the mess\n2. Paste the whole error, not just \"it's broken\"\n3. Ask for the cause first, no code yet\n4. Write a test that fails, then fix it until it's green\n\nGood to know: /rewind follows the edits Claude makes to your files. It is not a replacement for git, and files changed only by terminal commands may stay as they are. So commit often too. The screens are simplified examples.\n\nHow many times did you hear \"it's fixed\" this week?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "claude code, ai coding, vibe coding, fix bugs with ai, claude code rewind, debugging with ai, ai doom loop, claude code tips, failing test first",
+ "caption": "\"It's fixed!\" For the ninth time 😭\n\nHow to get out of the fix loop:\n\n1. Two bad fixes → /rewind, back before the mess\n2. Paste the WHOLE error, not \"it's broken\"\n3. \"Find the cause first. Don't change any code yet.\"\n4. Write a test that fails, then fix it until it's green\n\nSave this for your next bug 🔖\nHow many times did you hear \"it's fixed\" this week?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://code.claude.com/docs/en/best-practices",
+  "https://code.claude.com/docs/en/checkpointing"
+ ],
+ "x_text": "\"It's fixed!\" For the ninth time 😭\n\nGet out of the fix loop:\n\n1. Two bad fixes → /rewind\n2. Paste the whole error\n3. \"Find the cause first. No code yet.\"\n4. Failing test, then the fix\n\nHow many times this week?\n\n#claudecode #vibecoding"
+}

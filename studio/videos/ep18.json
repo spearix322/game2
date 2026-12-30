@@ -1,0 +1,12 @@
+{
+ "title": "Tired of clicking YES in Claude Code? Fix it safely",
+ "description": "After the 50th \"Can I run this?\" you stop reading, and that's when the scary one gets a yes.\n\nFewer prompts, without giving up safety:\n\n1. /permissions: allow the safe stuff, like Bash(npm test *)\n2. /fewer-permission-prompts: finds safe commands you keep approving and adds them to your list\n3. Deny rules: block things like Bash(rm *) or Read(./.env). Deny wins over allow\n4. Shift + Tab: switch to \"accept edits\" for small edits\n\nGood to know: deny rules help, but they can't catch every way to do the same thing, so keep git and backups. Numbers and screens in the video are examples.\n\nHow many times did you click yes today?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "claude code permissions, claude code, fewer permission prompts, claude code tips, vibe coding, ai coding, accept edits, claude code settings, ai agent safety",
+ "caption": "\"Can I read this file?\" YES. \"Can I delete the project?\" YE... WAIT 😱\n\nFewer clicks, same safety:\n\n1. /permissions → allow safe stuff, like your tests\n2. /fewer-permission-prompts → finds the safe commands you use most\n3. Deny rules → block the scary stuff\n4. Shift + Tab → accept small edits\n\nSave this, and save your finger 🔖\nHow many times did you click yes today?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://code.claude.com/docs/en/permissions",
+  "https://code.claude.com/docs/en/permission-modes",
+  "https://code.claude.com/docs/en/commands"
+ ],
+ "x_text": "\"Can I read this file?\" YES. \"Can I delete the project?\" YE... WAIT 😱\n\nFewer clicks in Claude Code:\n\n/permissions → allow safe\n/fewer-permission-prompts\nDeny → block scary\nShift+Tab → small edits\n\n#claudecode #vibecoding"
+}

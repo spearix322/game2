@@ -5,7 +5,7 @@ for a_,b_ in zip(RP,RP[1:]):
 for _ in range(3): PTS=[PTS[0]]+[(PTS[k-1]+PTS[k]*2+PTS[k+1])/4 for k in range(1,len(PTS)-1)]+[PTS[-1]]
 RS=[]
 for k in range(len(PTS)//4):
-    e=emp('rs',None,(0,0,0));box('rs1',M['white'],e,(0,0,0),(.4,.012,.094),0)
+    e=emp('rs',None,(0,0,0));box('rs1',M['white'],e,(0,0,0),(.4,.012,.094),0);box('rs4',M['ink'],e,(-.05*(1+k%3),.009,0),(.2,.006,.022),0) if k%2 else 0
     if k%2: box('rs2',M['ink'],e,(-.06,-.009,0),(.2,.006,.022),0);box('rs3',M['red'],e,(.13,-.009,0),(.07,.006,.026),0)
     RS.append(e)
 PRN=emp('prn',None,(.62,-.3,0));box('pr1',M['mug'],PRN,(0,0,.17),(.62,.4,.34),.06);box('pr2',M['slot'],PRN,(0,0,.342),(.46,.06,.01),.002);txt('pr3','AI BILL',M['white'],PRN,(0,-.205,.17),.12)

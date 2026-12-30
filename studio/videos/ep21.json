@@ -1,0 +1,10 @@
+{
+ "title": "They paid, but your app stays locked? Use a webhook",
+ "description": "A customer pays, closes the tab too early, and your thank you page never opens. If that page unlocks the product, they paid for nothing.\n\nThe fix with Stripe:\n\n1. Use a webhook: Stripe calls your server\n2. Listen for checkout.session.completed\n3. Check the Stripe-Signature, so nobody can fake a payment\n4. The same event can come twice: unlock only once\n5. Test locally: stripe listen --forward-to localhost:3000/your-webhook\n\nGood to know: some payment methods confirm later. Check payment_status, and also handle checkout.session.async_payment_succeeded. The code on screen is simplified.\n\nWhat broke on your first payment?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "stripe webhook, checkout.session.completed, stripe checkout, vibe coding, ai coding, stripe listen, payment not working, saas launch, stripe signature",
+ "caption": "They paid. Your app said NO 😬\n\nDon't unlock from the thank you page. People close the tab.\n\n1. Use a webhook: Stripe calls your server\n2. Listen for checkout.session.completed\n3. Check the signature\n4. Same event twice? Unlock once\n5. Test it with stripe listen\n\nSave this before your first sale 🔖\nWhat broke on your first payment?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://docs.stripe.com/checkout/fulfillment"
+ ],
+ "x_text": "They paid. Your app said NO 😬\n\nDon't unlock from the thank you page:\n\n1. Webhook\n2. checkout.session.completed\n3. Check the signature\n4. Unlock only once\n5. Test: stripe listen\n\nWhat broke on yours?\n\n#claudecode #vibecoding"
+}

@@ -1,5 +1,5 @@
 CB=mat('cardb','#c98f4e',.8,0);CB2=mat('cardb2','#a8713a',.8,0)
-PK=emp('pk',None,(.52,-.5,0));box('pk1',CB,PK,(0,0,.25),(.62,.52,.5),.015);box('pk2',M['lamp'],PK,(0,-.262,.25),(.1,.006,.5),0);box('pk3',M['white'],PK,(-.02,-.268,.27),(.52,.008,.24),.004);PKT=txt('pk4','toast\n-super-fast',M['ink'],PK,(-.02,-.276,.27),.085);box('pk5',M['slot'],PK,(0,0,.503),(.56,.46,.006),0)
+PK=emp('pk',None,(.52,-.5,0));box('pk1',CB,PK,(0,0,.25),(.62,.52,.5),.015);box('pk2',M['lamp'],PK,(0,-.262,.25),(.1,.006,.5),0);box('pk3',M['white'],PK,(-.02,-.268,.27),(.52,.008,.24),.004);PKT=txt('pk4','toast-\nsuper-fast',M['ink'],PK,(-.02,-.274,.27),.105);box('pk5',M['slot'],PK,(0,0,.503),(.56,.46,.006),0)
 FL={s:emp('fl',PK,(s*.31,0,.5)) for s in(-1,1)}
 for s in(-1,1): box('fl1',CB2 if s>0 else CB,FL[s],(-s*.155,0,.008),(.31,.52,.014),.003)
 BG=[mkbug() for _ in range(8)]
