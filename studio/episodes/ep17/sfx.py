@@ -1,0 +1,5 @@
+err(W('q1','fixed'));ding(W('q2',"it's"));pop(W('q3','two'));boom(W('q3','two')+.05);[pop(ts('q4')+.3+.27*k) for k in range(11)];err(W('q5','fix'))
+err(ts('r1')+.05);err(ts('r1')+.3);boom(W('r1','stop'));typing(W('r1','/rewind'),7,.55);sweep(W('r1','go'),0,.6);ding(W('r1','go')+.4)
+typing(W('r2','paste'),12,.8);err(W('r2','broken'));typing(W('r3','find'),18,.8);typing(W('r3',"don't"),18,.9);ding(W('r3','code')+.15)
+typing(W('r4','write'),8,.6);err(W('r4','fails'));pop(W('r4','then'));pop(W('r4','then')+.35);ding(W('r4','green'));ding(W('r4','green')+.12,1568,2093)
+[pop(ts('r4m')+.4+.07*k) for k in range(10)];ding(W('r4m','gone'));pop(W('y2','more'))
