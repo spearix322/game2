@@ -14,7 +14,7 @@ def PROPS(t,d_,u,l,duck,toaster,onhead):
         XT.location=(.52+w*.35*1.0,-.74,.3);XT.rotation_euler=(0,0,0)
         if d_=='q4': h=.031*n/1.4;duck((.52+w*h*h*3.2,-.46,.031*n+.02),-.2,.55,flap=abs(w)>.05,quack=abs(math.sin(t*9))*(abs(w)>.05))
     if d_=='r4m':
-        for k,e in enumerate(XN): v=pop((u-.12*k)/.25) if u>.12*k else 0;put(e,(.18+.33*k,-.72+.1*(k%2),0),.98*v,(0,0,.06*(-1)**k))
+        for k,e in enumerate(XN): v=pop((u-.12*k)/.25) if u>.12*k else 0;put(e,(.1+.29*k,-.72+.1*(k%2),0),.98*v,(0,0,.06*(-1)**k))
 def CAM(t,d_,u,l,sh,c,g,f_):
     if d_=='q4' and t>WS('q4','now')-.06: c=V((-.5,-3.3,.75));g=V((.26,.3,1.0));f_=33
     elif sh=='two': c.x+=.08;g.x+=.09

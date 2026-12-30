@@ -12,7 +12,7 @@ def PROPS(t,d_,u,l,duck,toaster,onhead):
     XH.location=(.52,-.4,0);XH.scale=(1.15,)*3
     if d_!='r3m':
         T=t-LN[ID['q3']]['t0'];[setattr(e,'rotation_euler',(0,.7*math.cos(k*2.4)+.06*math.sin(t*3+k),0)) for k,e in enumerate(XP)]
-        x=.42+.42*math.sin(T*1.5+2.6);z=.95+.12*math.sin(T*2.3);put(XG,(x,-1.0,z),1.0,(0,.12*math.sin(T*2),0));duck((lp_(-0.02,.12,.5+.5*math.sin(T*1.5)),-1.15,0),.5*math.sin(T*1.5),.8) if 0 else None
+        x=.4+.3*math.sin(T*1.5+2.6);z=.95+.12*math.sin(T*2.3);put(XG,(x,-1.0,z),1.0,(0,.12*math.sin(T*2),0));duck((lp_(-0.02,.12,.5+.5*math.sin(T*1.5)),-1.15,0),.5*math.sin(T*1.5),.8) if 0 else None
     else:
         for k,e in enumerate(XP): v=max(0,u-.02*k);show(e,v<.45);a=k*2.4;e.location=(.1*1.1*math.cos(a)+3*v*math.cos(a)*.6,-.33-1.2*v,.12+.045*k+2.2*v-4*v*v)
         XH.scale=(1.15*(1+.1*math.sin(min(1,u/.35)*math.pi)),)*3;put(XG,(.46,-.95,.42),1.55*pop((u-.15)/.3) if u>.15 else 0,(0,.05*math.sin(t*4),0))

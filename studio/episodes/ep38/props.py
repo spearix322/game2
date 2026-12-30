@@ -1,4 +1,4 @@
-XG=emp('xg',None,(.58,-.48,0));XB=emp('xb',XG,(0,0,0));sph('xg1',M['pink'],XB,(0,0,.36),(.4,.29,.29));sph('xg2',M['pink'],XB,(-.33,-.06,.4),(.2,.19,.19));cyl('xg3',M['nose'],XB,(-.53,-.09,.38),.085,.08,(0,1.571,.2),bev=.02)
+XG=emp('xg',None,(.62,-.46,0));XG.scale=(.9,)*3;XB=emp('xb',XG,(0,0,0));sph('xg1',M['pink'],XB,(0,0,.36),(.4,.29,.29));sph('xg2',M['pink'],XB,(-.33,-.06,.4),(.2,.19,.19));cyl('xg3',M['nose'],XB,(-.53,-.09,.38),.085,.08,(0,1.571,.2),bev=.02)
 for s in(-1,1):
     sph('xg4',M['mouth'],XB,(-.575,-.1+s*.03,.38),(.012,.014,.022));sph('xg5',M['pink'],XB,(-.3,-.05+s*.13,.6),(.05,.035,.09),(s*-.3,.3,0))
 for x in(-.2,.2):
@@ -18,7 +18,7 @@ def PROPS(t,d_,u,l,duck,toaster,onhead):
         a=WS('q4','so')-.1
         for k,e in enumerate(XC):
             v=(t-a-.27*k)/.42
-            if 0<v<1: put(e,arc((.35+.1*(k%3),-.6,1.75),(.58,-.48,.62),v,.0),.95,(0,.5*math.sin(v*4),v*6))
+            if 0<v<1: put(e,arc((.35+.1*(k%3),-.6,1.75),(.62,-.46,.56),v,.0),.95,(0,.5*math.sin(v*4),v*6))
             k_=max(k_ if isinstance(k_,float) else 0,1-abs(v-1.1)/.2)
         XB.scale=(1+.05*k_,1+.05*k_,1-.07*k_)
         w=t-LN[ID['q4']]['t0'];put(XE,(.12+.03*math.sin(t*2),-1.05,.21+.02*abs(math.sin(t*6))),1.15,(0,.1*math.sin(t*6),.2))
