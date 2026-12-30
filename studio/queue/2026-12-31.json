@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep18.mp4",
+ "title": "Tired of clicking YES in Claude Code? Fix it safely",
+ "caption": "\"Can I read this file?\" YES. \"Can I delete the project?\" YE... WAIT 😱\n\nFewer clicks, same safety:\n\n1. /permissions → allow safe stuff, like your tests\n2. /fewer-permission-prompts → finds the safe commands you use most\n3. Deny rules → block the scary stuff\n4. Shift + Tab → accept small edits\n\nSave this, and save your finger 🔖\nHow many times did you click yes today?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "\"Can I read this file?\" YES. \"Can I delete the project?\" YE... WAIT 😱\n\nFewer clicks in Claude Code:\n\n/permissions → allow safe\n/fewer-permission-prompts\nDeny → block scary\nShift+Tab → small edits\n\n#claudecode #vibecoding"
+}
