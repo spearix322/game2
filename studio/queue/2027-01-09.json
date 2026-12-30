@@ -1,6 +1,6 @@
 {
- "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep15.mp4",
- "title": "Your AI says every idea is great. Ask this first",
- "caption": "A toaster that sends emails? \"Great idea!\" 🍞✉️\n\nAsk your AI for problems first:\n\n1. Shift+Tab until plan mode is on\n2. \"What's wrong with this idea? What's the simplest version?\"\n3. Cut the extras, approve, build\n\nWhat's the wildest app you asked an AI to build?\n\n#vibecoding #claudecode #aicoding #buildinpublic #prompts",
- "x_text": "A toaster that sends emails? \"Great idea!\" 🍞✉️\n\nAsk your AI for problems first:\n\n1. Shift+Tab until plan mode is on\n2. \"What's wrong with this idea?\"\n3. Cut the extras, approve, build\n\n#vibecoding #claudecode"
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep09.mp4",
+ "title": "Don't give your AI the delete button (Supabase MCP)",
+ "caption": "\"Ooh! What does this red button do?\" 🔴\n\nLet your AI look at your database, not delete it:\n\n1. Add read_only=true to the Supabase MCP link\n2. Use a test project\n3. Approve every query by hand\n\nRead-only can still read private data, so keep real customers out of it.\n\nSave this before you connect anything.\n\n#supabase #vibecoding #claudecode #aicoding #webdev",
+ "x_text": "\"Ooh! What does this red button do?\" 🔴\n\nLet your AI look at your database, not delete it:\n\n1. Add read_only=true to the Supabase MCP link\n2. Use a test project\n3. Approve every query by hand\n\n#supabase #vibecoding"
 }

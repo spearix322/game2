@@ -1,6 +1,6 @@
 {
- "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep04.mp4",
- "title": "Your AI codes with OLD docs. Give it new ones",
- "caption": "Your AI may be coding from old docs 📚\n\nIts training stopped. Your libraries kept updating.\n\n1. Run: npx ctx7 setup\n2. Sign in and pick your agent\n3. Ask like normal and add \"use context7\"\n\nTell it your version, and still run your tests.\n\nSave this for your next project.\n\n#vibecoding #claudecode #nextjs #aicoding #webdev",
- "x_text": "Your AI may be coding from old docs 📚\n\n1. Run: npx ctx7 setup\n2. Sign in and pick your agent\n3. Ask like normal and add \"use context7\"\n\nTell it your version, and still run your tests.\n\n#vibecoding #claudecode"
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep10.mp4",
+ "title": "Your form check protects nothing. Fix it like this",
+ "caption": "Nice door. Where are the walls? 🚪🦆\n\nA form check in the browser is easy to skip.\n\n1. Describe your data on the server (Zod helps)\n2. Check every request, reject bad data\n3. Look up the price in your own database\n\nSave this before you take your first payment.\n\n#vibecoding #websecurity #webdev #typescript #aicoding",
+ "x_text": "Nice door. Where are the walls? 🚪🦆\n\nA form check in the browser is easy to skip.\n\n1. Check every request on the server\n2. Reject bad data\n3. Look up the price in your own database\n\n#vibecoding #webdev"
 }

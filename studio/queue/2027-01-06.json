@@ -1,6 +1,6 @@
 {
- "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep12.mp4",
- "title": "Stop typing the same prompt. Make it a skill",
- "caption": "Same prompt. Tenth time today. 🦜\n\nTurn it into a skill:\n\n1. Tell Claude Code: \"turn this prompt into a skill called check\"\n2. Read and fix SKILL.md\n3. Type /check\n\nWhich prompt do you send every day?\n\n#vibecoding #claudecode #aicoding #productivity #webdev",
- "x_text": "Same prompt. Tenth time today. 🦜\n\nTell Claude Code: \"turn this prompt into a skill called check\". Read it, fix it, then just type /check\n\nWhich prompt do you send every day?\n\n#vibecoding #claudecode"
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep06.mp4",
+ "title": "One prompt broke my whole app. Do this first",
+ "caption": "It worked five minutes ago... then came one more prompt 💥\n\nMake a save point first:\n\n1. git add . + git commit\n2. Broke it? git restore .\n3. In Claude Code: /rewind\n\nCareful: git restore . deletes edits you did not commit.\n\nSend this to someone who never commits.\n\n#vibecoding #git #claudecode #aicoding #webdev",
+ "x_text": "It worked five minutes ago... then came one more prompt 💥\n\nMake a save point first:\n\n1. git add . + git commit\n2. Broke it? git restore .\n\nCareful: git restore . deletes edits you did not commit.\n\n#vibecoding #git"
 }
