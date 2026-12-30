@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep20.mp4",
+ "title": "Your AI can install packages that don't exist",
+ "caption": "Your AI installed a package it made up 📦🐞\n\nSomeone can publish that fake name first, with bad code inside.\n\nBefore you install:\n\n1. Open its page on npm\n2. Check downloads, age, code link\n3. Rule: \"Never add a package without asking me first\"\n4. Ask: can we do it with what we have?\n\nIn one study of 16 older AI models, about 1 in 5 suggested packages didn't exist.\n\nSave this before your next install 🔖\nDid your AI ever make one up?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "Your AI can install a package it made up 📦🐞\n\nBefore you install:\n\n1. Open it on npm\n2. Check downloads, age, code\n3. Rule: \"Ask me first\"\n4. Do we even need it?\n\nDid yours ever make one up?\n\n#claudecode #vibecoding"
+}
