@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # fast.sh <epNN> prep | still <f,f> | plates | render | finish      needs STUDIO_WORK with b/ t/ models/ and w/win_*.png
-set -euo pipefail
+set -euo pipefail; [ "$2" != finish ] || set -- "$1" finish "$(realpath -m "$3")"
 F=$(dirname "$(realpath "$0")"); export EP=$F/../episodes/$1 PYTHONDONTWRITEBYTECODE=1 RES=${RES:-640x1138}; cd "$STUDIO_WORK"; mkdir -p w/cap w/fr w/pl; PY=t/bin/python
 case $2 in
 prep) rm -f w/cap/*; $PY $F/tts.py; $PY $F/caps.py > w/caps.log & $PY $F/mix.py & $PY -c "
