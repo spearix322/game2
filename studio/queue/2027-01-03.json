@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep21.mp4",
+ "title": "They paid, but your app stays locked? Use a webhook",
+ "caption": "They paid. Your app said NO 😬\n\nDon't unlock from the thank you page. People close the tab.\n\n1. Use a webhook: Stripe calls your server\n2. Listen for checkout.session.completed\n3. Check the signature\n4. Same event twice? Unlock once\n5. Test it with stripe listen\n\nSave this before your first sale 🔖\nWhat broke on your first payment?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "They paid. Your app said NO 😬\n\nDon't unlock from the thank you page:\n\n1. Webhook\n2. checkout.session.completed\n3. Check the signature\n4. Unlock only once\n5. Test: stripe listen\n\nWhat broke on yours?\n\n#claudecode #vibecoding"
+}
