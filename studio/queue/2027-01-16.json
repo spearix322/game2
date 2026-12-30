@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep22.mp4",
+ "title": "You refresh the page and everything is gone? Do this",
+ "caption": "I refreshed the page. Everything was gone 😱\n\n1. Test: add one thing, then refresh\n2. Small settings, like dark mode: localStorage is fine\n3. Real data: a database, like Supabase\n4. Prompt: \"Save every change to the database, and load it when the page opens\"\n5. Log in on your phone. Same list? Now it's saved\n\nSave this before your next refresh 🔖\nWhat did you lose?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "I refreshed the page. Everything was gone 😱\n\n1. Test: add, then refresh\n2. Small settings: localStorage\n3. Real data: a database\n4. Check it on your phone\n\nWhat did you lose?\n\n#claudecode #vibecoding"
+}
