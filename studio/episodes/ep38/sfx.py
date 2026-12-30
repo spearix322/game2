@@ -1,0 +1,3 @@
+err(W('q1',"can't"));boom(W('q1','it'));ding(W('q1','cent'),2093,2637);ding(W('q2','three'));err(W('q2','tiny'));[key(ts('q3')+.12*k) for k in range(9)];[ding(W('q4','so')+.3+.27*k,1568,2093) for k in range(6)];err(W('q5','thousand'))
+err(W('r1',"don't"));boom(W('r1','save',1));ding(W('r1','save',1)+.1);typing(W('r2','put'),10,.7);ding(W('r2','only'));err(W('r3','half'));pop(W('r3','pick'));ding(W('r3','everywhere'));[key(ts('r3m')+.12*k) for k in range(5)];ding(ts('r3m')+.65,2093,2637)
+pop(W('r4','cents'));typing(W('r4','two'),12,.6);ding(W('r4','two')+.65);typing(W('r5','find'),24,1.4);typing(W('r5','move'),14,.8);pop(ID['r5']['t1']-.2);quack(W('y2','offense')+.3)

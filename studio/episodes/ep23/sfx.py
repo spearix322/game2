@@ -1,0 +1,3 @@
+ding(W('q1','sold'));err(W('q1','one'));boom(W('q1','for'));ding(W('q2','polite'));whoosh(ts('q3')+.25);quack(ts('q3')+.5);typing(W('q4','forget'),16,1.2);err(W('q4','agreed'));ding(W('q4','agreed')+.1,1568,2093);boom(W('q5','fell'))
+typing(W('r1','prompt'),16,.8);pop(W('r1','people'));err(W('r1','around'));ding(ts('r2')+.1);[err(W('r2','no',k)) for k in range(3)];ding(W('r3','price'));err(W('r3','never')+.3);[quack(ts('r3m')+.2+.35*k) for k in range(4)];sweep(ts('r3m')+.3)
+pop(W('r4','big'));pop(W('r4','human'));ding(W('r4','yes'));pop(W('r5','type'));typing(W('r5','type'),12,.7);pop(W('r5','see'));ding(ts('y1')-.3);ding(W('y2','one'),1568,2093)

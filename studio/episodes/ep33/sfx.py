@@ -1,0 +1,3 @@
+err(W('q1','empty'));boom(W('q1',"where's"));quack(W('q2','backup')+.3);[key(ts('q3')+.14*k) for k in range(18)];b_=W('q4','gone')-.12;boom(b_);boom(b_+.05);crash(b_+.1);err(W('q5','no'));err(W('q5','no',1))
+pop(W('r1','check'));err(W('r1','who'));err(W('r1','how'));typing(W('r2','on'),26,1.1);typing(W('r2','on')+1.2,14,.5);ding(ID['r2']['t1']-.1);ding(W('r3','keep'));ding(W('r3','somewhere'));err(W('r3','not'));pop(ts('r3m')+.05);boom(ts('r3m')+.5);ding(ts('r3m')+.55)
+sweep(W('r4','test')+.1,1,1.3);ding(W('r4','test')+1.5);err(W('r4','only'));ding(W('r5','big'));pop(W('r5','change'));ding(W('r5','fresh'));pop(W('y2','memory'))

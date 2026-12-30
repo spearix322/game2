@@ -1,0 +1,3 @@
+key(W('q1','refreshed'));err(W('q1','gone'));boom(W('q1','and'));ding(W('q2','magic'));crash(W('q4','kept'));key(W('q4','refresh')+.04);pop(W('q4','refresh')+.05);[pop(W('q4','wipes')+.13*k) for k in range(5)];err(W('q5','never'))
+pop(W('r1','add'));whoosh(W('r1','refresh')+.35);err(W('r1','gone'));ding(W('r2','small'));ding(W('r2','small')+.3);pop(W('r2','local'));[pop(W('r3','real')+.18*k) for k in range(3)];ding(W('r3','like'))
+[pop(ts('r3m')+.35+.13*k) for k in range(5)];boom(ts('r3m')+1.25);typing(W('r4','save'),20,1.1);typing(W('r4','load'),18,1.0);whoosh(W('r5','log'));[pop(W('r5','same')-.25+.12*k) for k in range(3)];ding(W('r5','now'));pop(W('y2','press'))

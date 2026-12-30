@@ -1,0 +1,10 @@
+{
+ "title": "Perfect on your laptop, broken on the phone? Fix it",
+ "description": "You test on a big screen. Many of your users hold a small one, and they won't zoom in. They leave.\n\n1. Press F12 and click the phone icon\n2. Set it to 375 px wide: nothing slides sideways\n3. Make every button thumb size: 44 px or more\n4. Prompt: \"Make every page work on a phone first, then on a big screen\"\n5. Test on a real phone, with one hand\n\nGood to know: on a Mac, use Cmd + Option + I instead of F12. The phone view in the browser is close, but not the same as a real phone. 44 px is a common comfortable size, not a law.\n\nWhat broke on your phone?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "mobile first, responsive design, website broken on mobile, device toolbar, vibe coding, ai coding, claude code, tap target size, web design",
+ "caption": "Perfect on my laptop. Broken on my phone 📱\n\n1. Press F12 and click the phone icon\n2. Set it to 375 px wide: nothing slides sideways\n3. Make every button thumb size: 44 px or more\n4. Prompt: \"Make every page work on a phone first, then on a big screen\"\n5. Test on a real phone, with one hand\n\nSave this before you share your link 🔖\nWhat broke on your phone?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://developer.chrome.com/docs/devtools/device-mode"
+ ],
+ "x_text": "Perfect on my laptop. Broken on my phone 📱\n\n1. F12, then the phone icon\n2. 375 px: nothing sideways\n3. Thumb-size buttons\n4. Test on a real phone\n\nWhat broke on your phone?\n\n#claudecode #vibecoding"
+}

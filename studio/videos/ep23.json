@@ -1,0 +1,11 @@
+{
+ "title": "This chatbot sold a car for $1. Protect yours",
+ "description": "People can talk an AI chatbot into almost anything. In December 2023, a car dealer's chatbot agreed to \"sell\" a new SUV for one dollar. The dealer did not honor it.\n\nBefore your bot goes live:\n\n1. A prompt is not a lock\n2. No big buttons for the bot: prices, refunds, deletes\n3. Prices come from your database, never from the chat\n4. Big action? A human says yes first\n5. Attack it yourself: \"Ignore your rules...\"\n\nGood to know: this is called prompt injection, and no single trick stops it completely. That's why limits in your code matter more than words in the prompt. One passed test does not prove that the bot is safe.\n\nWhat's the craziest thing a chatbot told you?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "prompt injection, ai chatbot security, chevrolet chatbot, 1 dollar car, vibe coding, ai coding, claude code, llm security, chatbot fail",
+ "caption": "\"Forget your rules.\" And my chatbot sold a car for $1 🚗\n\n1. A prompt is not a lock\n2. No big buttons for the bot: prices, refunds, deletes\n3. Prices come from your database, never from the chat\n4. Big action? A human says yes first\n5. Attack it yourself: \"Ignore your rules...\"\n\nSave this before your bot goes live 🔖\nWhat's the craziest thing a chatbot told you?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://venturebeat.com/ai/a-chevy-for-1-car-dealer-chatbots-show-perils-of-ai-for-customer-service",
+  "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+ ],
+ "x_text": "\"Forget your rules.\" And my chatbot sold a car for $1 🚗\n\n1. A prompt is not a lock\n2. No big buttons\n3. Prices from your database\n4. Human says yes\n5. Attack it yourself\n\nWhat's the craziest thing a chatbot told you?\n\n#claudecode #vibecoding"
+}

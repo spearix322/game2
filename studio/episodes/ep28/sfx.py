@@ -1,0 +1,3 @@
+[key(W('q1','clicked')+.12*k) for k in range(5)];boom(W('q1','we'));[ding(W('q2','clicks')+.1*k,1046+100*k,1568) for k in range(3)];[(pop(ts('q3')+.28+.2*k),key(ts('q3')+.28+.2*k)) for k in range(5)];[key(W('q4','clicked')+.05+.17*k) for k in range(9)];err(W('q4','new'));err(W('q5',"didn't"))
+key(W('r1','turn')+.3);pop(W('r1','turn')+.35);pop(W('r1','show'));pop(W('r2','give'));typing(W('r2','own'),12,.6);ding(W('r2','key')+.1);ding(W('r3','same'));[pop(W('r3','same')+.16*k) for k in(1,2)];boom(W('r3','i'));ding(ts('r3m')+.1);ding(ts('r3m')+.4,1568,2093)
+pop(W('r4','stripe'));typing(W('r4','called'),20,1.1);ding(ID['r4']['t1']-.2);[key(W('r5','click')+.11*k) for k in range(12)];ding(W('r5','angry'));pop(W('y2','hungry'))

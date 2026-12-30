@@ -1,0 +1,10 @@
+{
+ "title": "She clicked 5 times and got 5 pizzas. Fix double orders",
+ "description": "When a page is slow, people click again. If every click makes a new order, they pay twice.\n\n1. Turn the button off after one click, and show \"Working on it...\"\n2. Give every order its own key\n3. Same key twice? The server skips it\n4. In Stripe, send an Idempotency-Key\n5. Test it: click like you're angry\n\nGood to know: a turned-off button is not enough, because phones and networks can repeat a request too. Stripe's classic API can forget a key after 24 hours, so also keep the order key in your own database.\n\nWhat did you buy twice?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "idempotency key, double order bug, stripe idempotency, double click bug, vibe coding, ai coding, claude code, checkout bug, prevent duplicate payments",
+ "caption": "She clicked five times. We sent five pizzas 🍕🍕🍕🍕🍕\n\n1. Turn the button off after one click, and show \"Working on it...\"\n2. Give every order its own key\n3. Same key twice? The server skips it\n4. In Stripe, send an Idempotency-Key\n5. Test it: click like you're angry\n\nSave this before your first order 🔖\nWhat did you buy twice?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://docs.stripe.com/api/idempotent_requests"
+ ],
+ "x_text": "She clicked five times. We sent five pizzas 🍕🍕🍕🍕🍕\n\n1. Button off after 1 click\n2. One key per order\n3. Same key? Skip\n4. Stripe: Idempotency-Key\n\nWhat did you buy twice?\n\n#claudecode #vibecoding"
+}

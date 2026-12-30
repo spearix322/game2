@@ -1,0 +1,10 @@
+{
+ "title": "\"Blocked by CORS\"? Fix it on the server, not the page",
+ "description": "Your page asks another address for data. If that server doesn't allow your address, the browser won't let your page read the answer.\n\n1. Fix it on the server, not in your page\n2. Allow your exact address: Access-Control-Allow-Origin\n3. No star (*) for private data\n4. Not your server? Ask through your own backend\n5. Prompt: \"Fix CORS on the server, and allow only my domain\"\n\nGood to know: CORS is a browser rule, not a login. Other programs can still call your API, so protect it with real checks. A star is fine only for data that everybody may see.\n\nHow many hours did CORS cost you?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "cors error, blocked by cors policy, access-control-allow-origin, fix cors, vibe coding, ai coding, claude code, web development, api error",
+ "caption": "Blocked by CORS. What even is CORS?! 😤\n\n1. Fix it on the server, not in your page\n2. Allow your exact address: Access-Control-Allow-Origin\n3. No star (*) for private data\n4. Not your server? Ask through your own backend\n5. Prompt: \"Fix CORS on the server, and allow only my domain\"\n\nSave this for your next red error 🔖\nHow many hours did CORS cost you?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
+ ],
+ "x_text": "Blocked by CORS. What even is CORS?! 😤\n\n1. Fix it on the server\n2. Allow your exact address\n3. No * for private data\n4. Not yours? Use your backend\n\nHow many hours did CORS cost you?\n\n#claudecode #vibecoding"
+}

@@ -27,7 +27,7 @@ for id_,sp,shot,gap,txt in L:
     groups=[g for g in groups if any(c[0].isalpha() for c in g)]
     n=sum(len(b.split()) for _,b in toks)
     if len(groups)!=n: print('note merged',n,len(groups),say,''.join(p[0] for p in ph))
-    FU={'ðɛɹɑːɹ':3,'noʊmɔːɹ':3,'əvə':2,'fɚðə':2,'fɔːɹɐ':3,'fɔːɹə':3,'fɚɹə':2,'fɚɹɐ':2,'wɪððə':3,'ʌɾəv':2,'aʊɾəv':3,'ɔnðə':2,'ɪnðə':2,'fɹʌmðə':4,'ɪnɐ':2,'ɪnɐn':2,'aʊɾəvðə':5,'wʊdhɐv':3,'ðætwʌn':3}  # function words the phonemizer fuses
+    FU={'ðɛɹɑːɹ':3,'noʊmɔːɹ':3,'əvə':2,'fɚðə':2,'fɔːɹɐ':3,'fɔːɹə':3,'fɚɹə':2,'fɚɹɐ':2,'wɪððə':3,'ʌɾəv':2,'aʊɾəv':3,'ɔnðə':2,'ɪnðə':2,'fɹʌmðə':4,'ɪnɐ':2,'ɪnɐn':2,'aʊɾəvðə':5,'wʊdhɐv':3,'ðætwʌn':3,'nɑːɾə':4,'nɑːɾɐ':4,'ðɪswʌn':3,'ðæɾə':3,'æɾə':2,'æɾɐ':2,'wʌzɐ':3,'wʌzə':3,'ɐtwʌns':2,'ætwʌns':2,'fɹʌmðɪ':4,'ɪzɐ':2,'ɪzə':2,'mɛnɪəv':4}  # function words the phonemizer fuses
     j=0
     while j<len(groups) and len(groups)<n:
         g=groups[j];w_=[q for q in range(len(g)) if g[q][0].isalpha() and g[q][0] not in 'ˈˌ'];h=FU.get(''.join(g[q][0] for q in w_))

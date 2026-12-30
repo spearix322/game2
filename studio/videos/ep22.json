@@ -1,0 +1,10 @@
+{
+ "title": "You refresh the page and everything is gone? Do this",
+ "description": "If your app keeps data only in the page's memory, one refresh wipes it. It looked saved, but it never was.\n\n1. Test: add one thing, then refresh\n2. Small settings, like dark mode: localStorage is fine\n3. Real data: a database, like Supabase\n4. Prompt: \"Save every change to the database, and load it when the page opens\"\n5. Log in on your phone. Same list? Now it's saved\n\nGood to know: localStorage lives in one browser on one device, and it can be cleared. Never keep passwords or secret keys in it. When you add a database, also add login and access rules, so people see only their own data.\n\nWhat did you lose?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "data lost on refresh, localstorage, supabase, vibe coding, ai coding, claude code, save data to database, app loses data, beginner coding",
+ "caption": "I refreshed the page. Everything was gone 😱\n\n1. Test: add one thing, then refresh\n2. Small settings, like dark mode: localStorage is fine\n3. Real data: a database, like Supabase\n4. Prompt: \"Save every change to the database, and load it when the page opens\"\n5. Log in on your phone. Same list? Now it's saved\n\nSave this before your next refresh 🔖\nWhat did you lose?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
+ ],
+ "x_text": "I refreshed the page. Everything was gone 😱\n\n1. Test: add, then refresh\n2. Small settings: localStorage\n3. Real data: a database\n4. Check it on your phone\n\nWhat did you lose?\n\n#claudecode #vibecoding"
+}

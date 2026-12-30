@@ -1,0 +1,11 @@
+{
+ "title": "Google can't find your app? Check this one word",
+ "description": "Maybe Google hasn't seen your page yet. Or your own code says \"don't list me\".\n\n1. Search your code for noindex. It hides the page\n2. Open Google Search Console (free) and add your site\n3. Paste your link at the top, press Request indexing\n4. Many pages? Give Google a sitemap\n5. Say what your app does in the title. \"Home\" is not a title\n\nGood to know: some private pages should stay noindex, like an admin page. Asking for indexing does not guarantee it, and it can take days or weeks. The exact button names can change.\n\nCan Google find you?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "app not on google, noindex, google search console, request indexing, sitemap, seo for beginners, vibe coding, ai coding, claude code",
+ "caption": "I googled my app. It doesn't exist 👻\n\n1. Search your code for noindex. It hides the page\n2. Open Google Search Console (free) and add your site\n3. Paste your link at the top, press Request indexing\n4. Many pages? Give Google a sitemap\n5. Say what your app does in the title. \"Home\" is not a title\n\nSave this for your next launch 🔖\nCan Google find you?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://support.google.com/webmasters/answer/9012289",
+  "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+ ],
+ "x_text": "I googled my app. It doesn't exist 👻\n\n1. Search your code: noindex\n2. Google Search Console\n3. Request indexing\n4. Sitemap\n5. A real title\n\nCan Google find you?\n\n#claudecode #vibecoding"
+}

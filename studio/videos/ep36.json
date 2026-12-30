@@ -1,0 +1,11 @@
+{
+ "title": "Your link shows a gray box? Add these tags",
+ "description": "When you share a link, the chat app looks for a title and a picture. If your page has none, your launch looks like spam.\n\n1. Add Open Graph tags to your page\n2. Title, description, and one wide picture (1200 x 630)\n3. Use the full picture address, with https\n4. Prompt: \"Add Open Graph tags to every page, each with its own title\"\n5. Still gray? Use \"Scrape Again\" in Facebook's Sharing Debugger\n\nGood to know: every app saves previews in its own way, so other apps may need their own tool or some time. localhost links never get a preview, because nobody else can open them.\n\nWhat does yours look like?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "open graph tags, og image, link preview not showing, facebook sharing debugger, vibe coding, ai coding, claude code, social preview, launch checklist",
+ "caption": "I shared my app. It was a gray box ⬜\n\n1. Add Open Graph tags to your page\n2. Title, description, and one wide picture (1200 x 630)\n3. Use the full picture address, with https\n4. Prompt: \"Add Open Graph tags to every page, each with its own title\"\n5. Still gray? Use \"Scrape Again\" in Facebook's Sharing Debugger\n\nSave this before you post your link 🔖\nWhat does yours look like?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://ogp.me",
+  "https://developers.facebook.com/docs/sharing/webmasters/images"
+ ],
+ "x_text": "I shared my app. It was a gray box ⬜\n\n1. Add Open Graph tags\n2. One picture, 1200 x 630\n3. Full https address\n4. Still gray? Sharing Debugger\n\nWhat does yours look like?\n\n#claudecode #vibecoding"
+}

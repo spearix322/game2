@@ -1,0 +1,3 @@
+boom(W('q1','four'));err(W('q1','thousand'));pop(W('q2','somewhere'));err(ts('q3')+.1);[pop(ts('q3')+1.3+.22*k) for k in range(16)];quack(ts('q4')+.8);quack(ts('q4')+2.4);ding(W('q5','fix'));crash(W('q5','break'))
+typing(W('r1','what'),16,.9);err(W('r1','ten'));[pop(W('r1','ten')+.12*k) for k in(1,2)];ding(W('r2','login'));ding(W('r2','cart'),1175,1760);ding(W('r2','there')+.25,1568,2093);typing(W('r3','split'),20,1.1);typing(W('r3','move'),10,.6);typing(W('r3','change'),14,.8)
+[ding(W('r4',w),1046+130*k,1568+190*k) for k,w in enumerate(('move','test','commit'))];[pop(ts('r4m')+.05+.12*k) for k in range(3)];typing(W('r5','no'),20,1.0);sweep(W('r5','three'),0,.6);ding(W('r5','three')+.65);pop(W('y2','angry'))

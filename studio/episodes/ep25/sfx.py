@@ -1,0 +1,3 @@
+ding(W('q1','works'));err(W('q1','dead'));boom(W('q1','online'));quack(W('q2','joke')+.4);sweep(ts('q3')+.15,1,.7);sweep(ts('q3')+.85,0,.35);boom(ts('q3')+1.3);ding(W('q4','keys'));pop(W('q4','stayed'));err(W('q5','no'))
+[pop(W('r1','open')+.13*k) for k in range(2)];err(W('r1','first'));typing(W('r2','missing'),7,.45);typing(W('r2','add'),12,.8);ding(W('r2','variables'));pop(W('r3','deploy'));ding(W('r3','deploy')+1.0);err(W('r3','old'));sweep(ts('r3m')+.1,1,.9);ding(ts('r3m')+.9)
+typing(W('r4','list'),26,1.7);[pop(W('r4','my')+.2+.16*k) for k in range(3)];typing(W('r5','run'),13,.6);ding(W('r5','first'));pop(W('y2','keys'))

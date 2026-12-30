@@ -1,0 +1,3 @@
+ding(W('q1','two'));boom(W('q1','now'));[ding(W('q2','fixed',k),1318-200*k,1975-300*k) for k in range(2)];err(W('q2','me'));[pop(ts('q3')+.25*k) for k in range(5)];err(W('q3','stop'));pop(W('q4','one'));whoosh(W('q4','then'));crash(W('q4','then')+.25);err(W('q5','half'))
+pop(W('r1','give'));pop(W('r1','give')+.3);boom(W('r1','worktree'));typing(W('r2','claude'),20,1.4);ding(W('r2','name'));ding(W('r2','name')+.2,1568,2093);ding(W('r3','login'));ding(W('r3','payments'),1568,2093);pop(ts('r3m')+.05);[pop(ts('r3m')+.3+.39*k) for k in range(3)]
+pop(W('r4','new'));err(W('r4','secret'));typing(W('r4','tell'),5,.4);ding(W('r5','merge'));pop(W('r5','test'));ding(W('r5','then'));ding(ID['r5']['t1']-.2,1568,2093);pop(W('y2','you',1))

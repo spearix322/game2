@@ -1,0 +1,10 @@
+{
+ "title": "5,000 new users in one night? They're all bots",
+ "description": "A sign up form with no guard is easy to fill in with a script. You get fake users and real bills.\n\n1. Put a guard on the form, like Cloudflare Turnstile (it has a free plan)\n2. Check its token on your server\n3. Limit signups, for example 5 an hour from one address\n4. New users confirm their email first\n5. Clean your list: look first, delete second\n\nGood to know: people in one office or school can share one address, so don't set the limit too low. No guard stops every bot. Make a backup before you delete users.\n\nHow many of your users were real?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "fake signups, bot signups, cloudflare turnstile, captcha alternative, rate limiting, vibe coding, ai coding, claude code, spam accounts",
+ "caption": "5,000 new users in one night! All of them robots 🤖\n\n1. Put a guard on the form, like Cloudflare Turnstile (it has a free plan)\n2. Check its token on your server\n3. Limit signups, for example 5 an hour from one address\n4. New users confirm their email first\n5. Clean your list: look first, delete second\n\nSave this before you launch 🔖\nHow many of your users were real?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://developers.cloudflare.com/turnstile/get-started/server-side-validation/"
+ ],
+ "x_text": "5,000 new users in one night! All of them robots 🤖\n\n1. Turnstile on the form\n2. Check it on the server\n3. Limit signups\n4. Confirm the email\n\nHow many of your users were real?\n\n#claudecode #vibecoding"
+}

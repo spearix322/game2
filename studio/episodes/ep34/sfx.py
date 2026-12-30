@@ -1,0 +1,3 @@
+ding(W('q1','perfect'));boom(W('q1','then'));err(W('q1','phone'));quack(W('q2','moon')+.2);whoosh(ts('q3')+.6);boom(ts('q3')+1.2);pop(ts('q3')+1.25);err(W('q4','small'));whoosh(W('q5',"they'll"));err(W('q5','leave'))
+key(W('r1','press')+.4);pop(W('r1','press')+.42);pop(W('r1','click'));ding(W('r1','click')+.25);sweep(W('r2','narrow'),0,.5);ding(W('r2','nothing'));sweep(W('r3','every'),1,.4);pop(W('r3','thumb'));ding(W('r3','thumb')+.1);[pop(ts('r3m')+.15+.08*k) for k in range(4)];ding(ts('r3m')+.95)
+typing(W('r4','make'),24,1.4);typing(W('r4','then'),14,.8);ding(ID['r4']['t1']-.2);[ding(W('r5','real')+.25*k,1046+130*k,1568+190*k) for k in range(3)];ding(W('y2','good'))

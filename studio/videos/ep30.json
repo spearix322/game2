@@ -1,0 +1,10 @@
+{
+ "title": "Your emails land in spam? Add these 3 records",
+ "description": "When your domain has no \"papers\", mail services can't tell you from a fake. So your welcome email goes to spam.\n\n1. Send from your own domain, not from a free Gmail address\n2. SPF: who may send for you\n3. DKIM: a signature, so nobody can change it\n4. DMARC: what to do with fakes\n5. Your email service gives you the records. Add them, then send yourself a test\n\nGood to know: Gmail asks every sender for SPF or DKIM. If you send about 5,000 emails a day or more, you need all three. Start DMARC with p=none and make it stricter later. The records help, but people must also want your emails.\n\nWhere did your last one land?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "emails going to spam, spf dkim dmarc, email deliverability, gmail sender guidelines, vibe coding, ai coding, claude code, dns records, saas email setup",
+ "caption": "Nobody got my emails. They were all in spam 📭\n\n1. Send from your own domain, not from a free Gmail address\n2. SPF: who may send for you\n3. DKIM: a signature, so nobody can change it\n4. DMARC: what to do with fakes\n5. Your email service gives you the records. Add them, then send yourself a test\n\nSave this before your next email 🔖\nWhere did your last one land?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://support.google.com/mail/answer/81126"
+ ],
+ "x_text": "Nobody got my emails. They were all in spam 📭\n\n1. Your own domain\n2. SPF: who may send\n3. DKIM: signature\n4. DMARC: what about fakes\n5. Test it\n\nWhere did your last one land?\n\n#claudecode #vibecoding"
+}

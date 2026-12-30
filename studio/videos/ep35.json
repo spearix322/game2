@@ -1,0 +1,10 @@
+{
+ "title": "One file, 4,000 lines? Split it like this",
+ "description": "Every \"just add this\" goes on the same pile, until even your AI reads the file in pieces. Then it fixes the top and breaks the bottom.\n\n1. Ask: \"What are my ten longest files?\"\n2. One file, one job: login here, cart there\n3. \"Split it into small files. Move the code. Change nothing else\"\n4. One piece at a time: move, test, commit\n5. Rule in CLAUDE.md: no file over 300 lines\n\nGood to know: 300 lines is a handy rule, not a law. Commit before you start. If you have no tests, click through the app after every piece.\n\nHow long is your longest file?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "refactoring with ai, split large file, claude md rules, claude code, vibe coding, ai coding, clean code, claude code tips, spaghetti code",
+ "caption": "One file. 4,000 lines. And I didn't write a single one 📚\n\n1. Ask: \"What are my ten longest files?\"\n2. One file, one job: login here, cart there\n3. \"Split it into small files. Move the code. Change nothing else\"\n4. One piece at a time: move, test, commit\n5. Rule in CLAUDE.md: no file over 300 lines\n\nSave this before your next feature 🔖\nHow long is your longest file?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://code.claude.com/docs/en/best-practices"
+ ],
+ "x_text": "One file. 4,000 lines. And I didn't write a single one 📚\n\n1. Find your longest files\n2. One file, one job\n3. Move code, change nothing\n4. Test, commit\n5. Max 300 lines\n\nHow long is your longest file?\n\n#claudecode #vibecoding"
+}

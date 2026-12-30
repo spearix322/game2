@@ -1,0 +1,2 @@
+err(W('q1','blocked'));boom(W('q1','what'));pop(W('q2','bouncer'));[(err(ts('q3')+.55+1.1*k),quack(ts('q3')+.65+1.1*k)) for k in range(5)];boom(W('q5','stopped'));ding(W('r1','fix'));err(W('r1','not'));typing(W('r2','tell'),22,1.3);ding(W('r2','yours'))
+err(W('r3','star'));boom(W('r3','star',1));sweep(ts('r3m')+.05,1,.35);ding(ts('r3m')+.4);[quack(ts('r3m')+.6+.4*k) for k in range(2)];pop(ts('r4')+.05);pop(W('r4','backend'));pop(W('r4','asks'));typing(W('r5','fix'),18,1.0);typing(W('r5','allow'),18,.9);ding(ID['r5']['t1']-.2);pop(W('y2','rude'))

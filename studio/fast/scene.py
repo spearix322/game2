@@ -289,6 +289,7 @@ def pop(u): u=min(1,max(0,u));return 1+2.2*(u-1)**3+1.2*(u-1)**2
 def lp_(a,b,x): return a+(b-a)*x
 #  id : (smile, surprise, anger, sleepy, gesture)
 EX,SIGN,YAW,SUS=EPS.EX,EPS.SIGN,EPS.YAW,EPS.SUS
+if isinstance(EPS.PUNCH,str): EPS.PUNCH=WS('q1',EPS.PUNCH)-LN[0]['t0']-.05   # the word that gets the hook punch
 exec(compile(open(os.path.dirname(os.path.realpath(__file__))+'/models.py').read(),'models','exec'))
 exec(compile(open(os.environ['EP']+'/props.py').read(),'props','exec'))
 def pose(f):

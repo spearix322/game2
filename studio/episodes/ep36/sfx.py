@@ -1,0 +1,2 @@
+ding(W('q1','shared'));boom(W('q1','and'));err(W('q1','gray'));pop(W('q2','nobody'));err(ts('q3')+.1);err(W('q4','none'));err(W('q5','spam'));[pop(W('r1','add')+.2*k) for k in range(4)];boom(W('r1','open'));pop(W('r2','title'));pop(W('r2','description'));ding(W('r2','picture'))
+ding(W('r3','full'));err(W('r3','not'));sweep(ts('r3m'),1,.4);ding(ts('r3m')+.4);ding(ts('r3m')+.55,1568,2093);typing(W('r4','add'),26,1.5);typing(W('r4','each'),16,.9);err(W('r5','saved'));key(W('r5','load'));ding(W('r5','load')+.12);pop(W('y2','face'))

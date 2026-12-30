@@ -1,0 +1,3 @@
+key(W('q1','one'));err(W('q1','stranger\'s'));boom(W('q1','and'));[ding(W('q2',w),1046+130*k,1568+190*k) for k,w in enumerate(('seven','eight','nine'))];pop(ts('q3')+.15);pop(ts('q3')+.6);err(ts('q3')+.7);pop(W('q4','but'));[quack(W('q4','but')+.3*k) for k in range(3)];err(W('q5','allowed'))
+pop(W('r1','make'));pop(W('r1','make')+.25);typing(W('r1','open'),8,.5);err(W('r1','other')+.1);typing(W('r2','does'),24,1.5);ding(W('r2','user')-.1);err(W('r3','no'));boom(W('r3','not'))
+[pop(ts('r3m')+.1*k) for k in range(3)];boom(ts('r3m')+.3);ding(ts('r3m')+.4);pop(W('r4','long'));err(W('r4',"they're"));typing(W('r5','check'),28,2.1);[ding(tl_+.14*k,1046+130*k,1568) for tl_ in [ID['r5']['t1']-.5] for k in range(3)];pop(W('y2','sit'))

@@ -1,0 +1,10 @@
+{
+ "title": "He changed 1 number and saw a stranger's order",
+ "description": "Your app checks that people are logged in. But does it check that the order is theirs? If not, changing order/8 to order/9 is enough.\n\n1. Test: make two accounts, open one's order from the other\n2. On your server, check the owner of every order\n3. Not theirs? Answer 404, not found\n4. Long random IDs help, but they are not a lock\n5. Prompt: \"Check the owner on every route that takes an ID\"\n\nGood to know: this bug is called IDOR, or broken access control. Check reading, changing and deleting. Test only your own app: opening other people's data on someone else's site can be illegal.\n\nDid you ever change a number in a link?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "idor, broken access control, web security, vibe coding security, ai coding, claude code, api security, owasp, app security for beginners",
+ "caption": "He changed one number in the link. And saw a stranger's order 😳\n\n1. Test: make two accounts, open one's order from the other\n2. On your server, check the owner of every order\n3. Not theirs? Answer 404, not found\n4. Long random IDs help, but they are not a lock\n5. Prompt: \"Check the owner on every route that takes an ID\"\n\nSave this before you launch 🔖\nDid you ever change a number in a link?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html"
+ ],
+ "x_text": "He changed one number in the link. And saw a stranger's order 😳\n\n1. Test with two accounts\n2. Check the owner on the server\n3. Not theirs? 404\n4. Random IDs are not a lock\n\nDid you ever change a number in a link?\n\n#claudecode #vibecoding"
+}

@@ -1,0 +1,11 @@
+{
+ "title": "Your database is empty and there's no backup?",
+ "description": "One wrong command can empty a table. On some free plans, nobody makes backups for you.\n\n1. Check your plan: who makes backups, and how often?\n2. Nobody? Make one yourself. Supabase: supabase db dump\n3. Keep the copy somewhere else\n4. Restore it once in a test project\n5. Before every big change, make a fresh one\n\nGood to know: the Supabase free plan has no automatic backups. The normal dump saves only the structure, so run it again with --data-only for the rows. Uploaded files are not in it. A backup holds private data, so never put it in a public repo.\n\nWhen was your last backup?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "database backup, supabase backup, supabase db dump, lost database, vibe coding, ai coding, claude code, restore database, data loss",
+ "caption": "My database is empty. \"Where's the backup?\" \"What backup?\" 💣\n\n1. Check your plan: who makes backups, and how often?\n2. Nobody? Make one yourself. Supabase: supabase db dump\n3. Keep the copy somewhere else\n4. Restore it once in a test project\n5. Before every big change, make a fresh one\n\nSave this and make a backup today 🔖\nWhen was your last backup?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://supabase.com/docs/guides/platform/backups",
+  "https://supabase.com/docs/reference/cli/supabase-db-dump"
+ ],
+ "x_text": "My database is empty. \"Where's the backup?\" \"What backup?\" 💣\n\n1. Check your plan\n2. No backups? Make one\n3. Keep it somewhere else\n4. Test the restore\n\nWhen was your last backup?\n\n#claudecode #vibecoding"
+}

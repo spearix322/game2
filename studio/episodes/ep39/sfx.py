@@ -1,0 +1,3 @@
+typing(W('q1','googled'),6,.4);err(W('q1',"doesn't"));boom(W('q1','it'));err(W('q2','no'));err(W('q2','no',1));whoosh(ts('q3')+.5);whoosh(ts('q4')+1);pop(W('q4','or'));err(W('q4',"don't"));boom(W('q5','code'))
+typing(W('r1','noindex'),7,.6);err(W('r1','noindex')+.7);boom(W('r1','hides'));pop(W('r2','open'));ding(W('r2','free'));typing(W('r2','add'),9,.5);typing(W('r3','paste'),18,.7);key(W('r3','press')+.35);ding(ID['r3']['t1']-.12);whoosh(ts('r3m')+.05);ding(ts('r3m')+.3);ding(ts('r3m')+.45,1568,2093)
+boom(W('r4','give'));[pop(W('r4',"that's")+.14*k) for k in range(4)];ding(W('r5','say'));err(W('r5','home'));pop(W('y2','days'))

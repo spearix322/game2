@@ -1,0 +1,3 @@
+ding(W('q1','blue'));err(W('q1','forty'));boom(W('q1','it'));ding(W('q2','blue'));[pop(ts('q3')-.0+.13*k) for k in range(24)];err(W('q4','everything'));boom(W('q5','big'))
+err(ts('r1')+.05);typing(W('r1','only'),18,1.1);ding(W('r1','this'));pop(W('r2','use'));[pop(W('r2','plan',1)+.18*k) for k in range(3)];ding(W('r2','before'));typing(W('r3','/diff'),5,.4);ding(W('r3','look'));[err(W('r3','look')+.16*k) for k in(1,2,3)]
+typing(W('r4','undo'),20,1.2);sweep(W('r4','except'),0,.8);ding(W('r4','except')+.8);pop(ts('r4m')+.1);ding(ts('r4m')+.3);key(ts('r4m')+.75);typing(W('r5','commit'),16,.9);ding(W('r5','then')-.15);pop(W('r5','next'));pop(W('y2','liked'))

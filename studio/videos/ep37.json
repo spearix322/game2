@@ -1,0 +1,10 @@
+{
+ "title": "Your app woke a customer up at 3 AM? Fix time zones",
+ "description": "You saved \"nine o'clock\", but not nine o'clock where. Your server has one clock. Your users have many.\n\n1. Save every moment in UTC\n2. Show it in the user's own time zone: the browser knows it\n3. For reminders, save the zone's name too, like America/New_York\n4. Summer time moves the clock. A name knows that, a plain number doesn't\n5. Test: set your computer to Tokyo, and look\n\nGood to know: for a past moment, UTC is enough. For a future \"9 AM every day\", save the local time and the zone name, because the difference to UTC changes during the year.\n\nWhat time did your app get wrong?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "time zone bug, utc, daylight saving time bug, javascript dates, vibe coding, ai coding, claude code, reminder app, iana time zone",
+ "caption": "My app woke a customer up. At 3 in the morning ⏰\n\n1. Save every moment in UTC\n2. Show it in the user's own time zone: the browser knows it\n3. For reminders, save the zone's name too, like America/New_York\n4. Summer time moves the clock. A name knows that, a plain number doesn't\n5. Test: set your computer to Tokyo, and look\n\nSave this before your next reminder 🔖\nWhat time did your app get wrong?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/resolvedOptions"
+ ],
+ "x_text": "My app woke a customer up. At 3 in the morning ⏰\n\n1. Save in UTC\n2. Show the user's time zone\n3. Reminders: save the zone name\n4. Test: Tokyo\n\nWhat time did your app get wrong?\n\n#claudecode #vibecoding"
+}

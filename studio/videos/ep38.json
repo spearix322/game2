@@ -1,0 +1,10 @@
+{
+ "title": "Your app loses cents? Never save prices like this",
+ "description": "Computers can't store most decimals exactly. So prices saved as decimals can be a tiny bit off, and it adds up.\n\n1. Save cents, not dollars: 1999, not 19.99\n2. Put the dot back only on the screen\n3. Half a cent? One rounding rule, used everywhere\n4. Stripe wants cents too: $20 is 2000\n5. Prompt: \"Find every price saved as a decimal, and move it to cents\"\n\nGood to know: some currencies, like the Japanese yen, have no cents, so check the currency first. An exact decimal type in your database is fine too. Make a backup before you change saved prices.\n\nWhat's your weirdest number bug?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "floating point error, 0.1 + 0.2, store money in cents, stripe amount cents, vibe coding, ai coding, claude code, javascript numbers, price bug",
+ "caption": "0.1 + 0.2 = 0.30000000000000004 🤯\n\n1. Save cents, not dollars: 1999, not 19.99\n2. Put the dot back only on the screen\n3. Half a cent? One rounding rule, used everywhere\n4. Stripe wants cents too: $20 is 2000\n5. Prompt: \"Find every price saved as a decimal, and move it to cents\"\n\nSave this before your first sale 🔖\nWhat's your weirdest number bug?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://docs.stripe.com/currencies"
+ ],
+ "x_text": "0.1 + 0.2 = 0.30000000000000004 🤯\n\n1. Save cents, not dollars\n2. Dot only on the screen\n3. One rounding rule\n4. Stripe: $20 = 2000\n\nWhat's your weirdest number bug?\n\n#claudecode #vibecoding"
+}

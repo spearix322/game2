@@ -1,0 +1,10 @@
+{
+ "title": "Your page takes 9 seconds? 4 fixes that work",
+ "description": "A slow app is often not slow. It carries too much: every order and every full-size photo, on every visit.\n\n1. Network tab, reload, find the biggest line\n2. Load 20 at a time, not 50,000\n3. Slow search? Add an index on that column\n4. Shrink the photos\n5. Prompt: \"Measure the slowest page first. Then fix only that\"\n\nGood to know: the numbers in the video are examples, your result will differ. An index makes reading faster and writing a little slower, so add it only where you search.\n\nHow slow was your worst page?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "slow website, make app faster, pagination, database index, image optimization, vibe coding, ai coding, claude code, web performance",
+ "caption": "One page. Nine seconds. I grew a beard 🐌\n\n1. Network tab, reload, find the biggest line\n2. Load 20 at a time, not 50,000\n3. Slow search? Add an index on that column\n4. Shrink the photos\n5. Prompt: \"Measure the slowest page first. Then fix only that\"\n\nSave this for your next slow page 🔖\nHow slow was your worst page?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://developer.mozilla.org/en-US/docs/Web/Performance"
+ ],
+ "x_text": "One page. Nine seconds. I grew a beard 🐌\n\n1. Network tab: find the biggest\n2. Load 20 at a time\n3. Add an index\n4. Shrink photos\n\nHow slow was your worst page?\n\n#claudecode #vibecoding"
+}

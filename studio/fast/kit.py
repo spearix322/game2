@@ -39,3 +39,13 @@ def rows(im,d,t,t0,R,top=190,step=165,f=62):
         U=t-t0-.12*k+.1
         if U>0: Y=top+step*k;d.rounded_rectangle((36,Y-72,964,Y+72),26,fill=GB,outline=GO,width=5);d.text((70,Y),c,font=i(f),fill=GR,anchor='lm');d.text((930,Y),x,font=i(50),fill=WH,anchor='rm')
 def center(d,y,x,f,col): d.text((500,y),x,font=f,fill=col,anchor='mm')
+def pan(d,y0,y1,ol=OR,bg=PN): d.rounded_rectangle((44,y0,956,y1),30,fill=bg,outline=ol,width=7)
+def edit(d,y0,y1,x,u,dur,z,col=WH,lh=None,cur=True):   # typed text in an outlined field
+    lh=lh or int(z*1.25);n=x.count('\n')+1;pan(d,y0,y1);typ(d,(88,(y0+y1)//2-(n*lh)//2+int(lh-z)//2-4),x,u,dur,m(z),col,lh,cur)
+CL={0:(RD,RB,(255,90,110)),1:(GR,GB,GO),2:(WH,PN,None),3:(WH,(47,107,255),None),4:((24,10,4),OR,None),5:(WH,(200,36,58),WH),6:(GY,PN,None)}
+def big(d,U,y0,y1,x,k=1,z=100,mono=False): c,b,o=CL[k];box(d,U,y0,y1,x,(m if mono else i)(z),c,b,o)
+def row(d,Y,l,r,U,k=2,f=60,h=66,rf=54,mono=True):
+    if U<=0: return
+    c,b,o=CL[k];Y+=int(40*(1-e3(U/.22)));d.rounded_rectangle((44,Y-h,956,Y+h),26,fill=b,outline=o,width=6);d.text((82,Y),l,font=(m if mono else i)(f),fill=c,anchor='lm');d.text((920,Y),r,font=i(rf),fill=c if k!=2 else GY,anchor='rm')
+def say(d,Y,x,U,z=64,col=GY,mono=False,al='lm',X=60):
+    if U>0: d.text((500 if al=='mm' else X,Y),x,font=(m if mono else i)(z),fill=col,anchor=al)

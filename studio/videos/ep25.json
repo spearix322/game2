@@ -1,0 +1,10 @@
+{
+ "title": "Works on your laptop, dead online? Check this first",
+ "description": "Your secret keys live in a file on your laptop, and that file does not go online with your code. So your app wakes up with no keys.\n\n1. Open the logs on your host. Read the first red line\n2. Missing key? Add it to the environment variables\n3. Deploy again: on Vercel, new values reach only new deployments\n4. Prompt: \"List every environment variable my app needs\"\n5. Next time, run npm run build at home first\n\nGood to know: it's right that your .env file stays home. Don't push it to GitHub. Missing keys are a common reason, but not the only one, so trust the log. Variables starting with NEXT_PUBLIC_ or VITE_ end up in the browser, so never put a secret there.\n\nWhat broke when you went live?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "environment variables, works on my machine, vercel deploy error, vercel environment variables, vibe coding, ai coding, claude code, app not working in production, npm run build",
+ "caption": "Works on my laptop. Dead online 💀\n\n1. Open the logs on your host. Read the first red line\n2. Missing key? Add it to the environment variables\n3. Deploy again: on Vercel, new values reach only new deployments\n4. Prompt: \"List every environment variable my app needs\"\n5. Next time, run npm run build at home first\n\nSave this before your next deploy 🔖\nWhat broke when you went live?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://vercel.com/docs/environment-variables"
+ ],
+ "x_text": "Works on my laptop. Dead online 💀\n\n1. Read the first red line in the logs\n2. Add the missing key\n3. Deploy again\n4. npm run build at home first\n\nWhat broke when you went live?\n\n#claudecode #vibecoding"
+}

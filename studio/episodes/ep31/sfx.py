@@ -1,0 +1,3 @@
+[ding(W('q1','thousand')+.1*k,1046+130*k,1568+190*k) for k in range(3)];boom(W('q1',"i'm"));err(W('q2','robots'));[pop(ts('q3')+.39*k) for k in range(14)];boom(W('q4','so'));err(W('q5','fake'));ding(W('q5','real'),700,500)
+pop(W('r1','put')+.1);ding(W('r1','put')+1.1);boom(W('r1','cloudflare'));typing(W('r2','check'),20,1.0);ding(W('r2','server'));err(W('r2','bots'));[(ding(W('r3','five')+.16*k,1046+90*k,1568) if k<5 else err(W('r3','five')+.16*k)) for k in range(7)];boom(W('r3','one'))
+boom(ts('r3m')+.25);[pop(ts('r3m')+.4+.17*k) for k in range(5)];key(W('r4','email')+.08);ding(W('r4','email')+.12);ding(W('r4','then'),1568,2093);[err(W('r5','look')+.1+.12*k) for k in range(2)];pop(W('r5','delete')+.1);pop(W('r5','delete')+.3);ding(W('y2','mom'))
