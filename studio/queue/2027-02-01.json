@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep38.mp4",
+ "title": "Your app loses cents? Never save prices like this",
+ "caption": "0.1 + 0.2 = 0.30000000000000004 🤯\n\n1. Save cents, not dollars: 1999, not 19.99\n2. Put the dot back only on the screen\n3. Half a cent? One rounding rule, used everywhere\n4. Stripe wants cents too: $20 is 2000\n5. Prompt: \"Find every price saved as a decimal, and move it to cents\"\n\nSave this before your first sale 🔖\nWhat's your weirdest number bug?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "0.1 + 0.2 = 0.30000000000000004 🤯\n\n1. Save cents, not dollars\n2. Dot only on the screen\n3. One rounding rule\n4. Stripe: $20 = 2000\n\nWhat's your weirdest number bug?\n\n#claudecode #vibecoding"
+}
