@@ -70,7 +70,7 @@ def frame(f):
     for a in TIPS:
         if a<=t<a+.13: im=im*(1-.3*(1-(t-a)/.13))+255*.3*(1-(t-a)/.13)
     im=np.clip(im,0,255).astype(np.uint8)
-    if t<ID['q2']['t0']-.05: z=1+.9*(1-e3((t+.12)/.25))+.03*math.sin(t*14);over(im,scaled(PLIM,z),1290,int(10*math.sin(t*60)*max(0,1-t/.5)))
+    if t<ID['q2']['t0']-.12: z=1+.9*(1-e3((t+.12)/.25))+.03*math.sin(t*14);over(im,scaled(PLIM,z),1290,int(10*math.sin(t*60)*max(0,1-t/.5)))
     if TIPS[0]<=t<TE:
         n=sum(c<=t for c in TIPS)-1;e=(TIPS+[TE])[n+1];over(im,bar(n,int(20*(t-TIPS[n])/(e-TIPS[n]))),150)
     sv=tm('y3','save')
