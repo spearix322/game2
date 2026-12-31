@@ -79,7 +79,7 @@ def frame(f):
     if c is not None: over(im,c[...,[2,1,0,3]],700 if WIDE else 0,420 if WIDE else 0)
     d=tl['dur']-t
     return im
-PLIM=pill(EPS.HOOK,92,(214,34,58,255),(255,255,255));PSV=pill('SAVE THIS',112,(255,122,58,255),(24,10,4),1)
+PLIM=pill(EPS.HOOK,min(92,int(92*13/max(1,len(EPS.HOOK)))),(214,34,58,255),(255,255,255));PSV=pill('SAVE THIS',112,(255,122,58,255),(24,10,4),1)
 RES=os.environ.get('RES','720x1280').split('x');RX,RY=int(int(RES[0])*1.125),int(int(RES[1])*1.125)
 if __name__=='__main__':
     if sys.argv[1]=='still':

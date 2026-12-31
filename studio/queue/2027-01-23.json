@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep29.mp4",
+ "title": "Two Claudes, one folder? Use worktrees",
+ "caption": "I started two Claudes. Now they're fighting 🥊\n\n1. Each Claude gets its own folder: a git worktree\n2. Start it with: claude --worktree login\n3. Split the job, so they don't touch the same files\n4. Keys missing? List .env in a .worktreeinclude file\n5. Merge one, test it, then merge the other\n\nSave this for your next two jobs 🔖\nHow many do you run at once?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "I started two Claudes. Now they're fighting 🥊\n\n1. claude --worktree login\n2. Split the job\n3. Copy .env: .worktreeinclude\n4. Merge one by one\n\nHow many do you run at once?\n\n#claudecode #vibecoding"
+}
