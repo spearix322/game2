@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep31.mp4",
+ "title": "5,000 new users in one night? They're all bots",
+ "caption": "5,000 new users in one night! All of them robots 🤖\n\n1. Put a guard on the form, like Cloudflare Turnstile (it has a free plan)\n2. Check its token on your server\n3. Limit signups, for example 5 an hour from one address\n4. New users confirm their email first\n5. Clean your list: look first, delete second\n\nSave this before you launch 🔖\nHow many of your users were real?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "5,000 new users in one night! All of them robots 🤖\n\n1. Turnstile on the form\n2. Check it on the server\n3. Limit signups\n4. Confirm the email\n\nHow many of your users were real?\n\n#claudecode #vibecoding"
+}
