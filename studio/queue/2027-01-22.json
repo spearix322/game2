@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep28.mp4",
+ "title": "She clicked 5 times and got 5 pizzas. Fix double orders",
+ "caption": "She clicked five times. We sent five pizzas 🍕🍕🍕🍕🍕\n\n1. Turn the button off after one click, and show \"Working on it...\"\n2. Give every order its own key\n3. Same key twice? The server skips it\n4. In Stripe, send an Idempotency-Key\n5. Test it: click like you're angry\n\nSave this before your first order 🔖\nWhat did you buy twice?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "She clicked five times. We sent five pizzas 🍕🍕🍕🍕🍕\n\n1. Button off after 1 click\n2. One key per order\n3. Same key? Skip\n4. Stripe: Idempotency-Key\n\nWhat did you buy twice?\n\n#claudecode #vibecoding"
+}
