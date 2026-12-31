@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep24.mp4",
+ "title": "Asked for a blue button, AI changed 41 files? Fix it",
+ "caption": "I asked for a blue button. It changed 41 files 😭\n\n1. Say where: \"Only change the button color in Header.tsx\"\n2. Bigger job? Plan mode first (Shift + Tab, or /plan)\n3. /diff shows what changed\n4. Too much? \"Undo everything, except the button\"\n5. Looks right? Commit, then ask for the next thing\n\nSave this for your next small change 🔖\nWhat did your AI improve without asking?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "I asked for a blue button. It changed 41 files 😭\n\n1. Say which file\n2. Plan mode\n3. /diff\n4. Undo the rest\n5. Commit\n\nWhat did your AI improve without asking?\n\n#claudecode #vibecoding"
+}
