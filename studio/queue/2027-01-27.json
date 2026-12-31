@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep33.mp4",
+ "title": "Your database is empty and there's no backup?",
+ "caption": "My database is empty. \"Where's the backup?\" \"What backup?\" 💣\n\n1. Check your plan: who makes backups, and how often?\n2. Nobody? Make one yourself. Supabase: supabase db dump\n3. Keep the copy somewhere else\n4. Restore it once in a test project\n5. Before every big change, make a fresh one\n\nSave this and make a backup today 🔖\nWhen was your last backup?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "My database is empty. \"Where's the backup?\" \"What backup?\" 💣\n\n1. Check your plan\n2. No backups? Make one\n3. Keep it somewhere else\n4. Test the restore\n\nWhen was your last backup?\n\n#claudecode #vibecoding"
+}
