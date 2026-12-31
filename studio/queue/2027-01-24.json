@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep30.mp4",
+ "title": "Your emails land in spam? Add these 3 records",
+ "caption": "Nobody got my emails. They were all in spam 📭\n\n1. Send from your own domain, not from a free Gmail address\n2. SPF: who may send for you\n3. DKIM: a signature, so nobody can change it\n4. DMARC: what to do with fakes\n5. Your email service gives you the records. Add them, then send yourself a test\n\nSave this before your next email 🔖\nWhere did your last one land?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "Nobody got my emails. They were all in spam 📭\n\n1. Your own domain\n2. SPF: who may send\n3. DKIM: signature\n4. DMARC: what about fakes\n5. Test it\n\nWhere did your last one land?\n\n#claudecode #vibecoding"
+}
