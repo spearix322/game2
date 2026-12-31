@@ -1,0 +1,6 @@
+{
+ "video_url": "https://raw.githubusercontent.com/spearix322/game2/claude/kind-pasteur-tycom3/studio/videos/ep25.mp4",
+ "title": "Works on your laptop, dead online? Check this first",
+ "caption": "Works on my laptop. Dead online 💀\n\n1. Open the logs on your host. Read the first red line\n2. Missing key? Add it to the environment variables\n3. Deploy again: on Vercel, new values reach only new deployments\n4. Prompt: \"List every environment variable my app needs\"\n5. Next time, run npm run build at home first\n\nSave this before your next deploy 🔖\nWhat broke when you went live?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "x_text": "Works on my laptop. Dead online 💀\n\n1. Read the first red line in the logs\n2. Add the missing key\n3. Deploy again\n4. npm run build at home first\n\nWhat broke when you went live?\n\n#claudecode #vibecoding"
+}
