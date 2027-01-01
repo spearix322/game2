@@ -9,7 +9,7 @@ from PIL import Image
 N=[l for l in kit.tl['lines'] if l['shot'][0]=='s'];o=Image.new('RGB',(len(N)*330,990))
 for j,l in enumerate(N):
     for r,q in enumerate((.35,.65,.98)): o.paste(s.draw(l['shot'],l['t0']+(l['t1']-l['t0'])*q).resize((324,324),3),(j*330,r*330))
-o.save('w/scr.png')" & wait;;
+if N: o.save('w/scr.png')" & wait;;
 plates) b/bin/python $F/scene.py plates > w/plates.log 2>&1;;
 render) for l in w/fr/*.lock; do [ -e "${l%.lock}" ] || rm -f "$l"; done; [ "$(ls w/pl | wc -l)" -ge "$($PY -c "import json;print(sum(l['shot'][0]=='s' for l in json.load(open('w/tl.json'))['lines']))")" ] || b/bin/python $F/scene.py plates > w/plates.log 2>&1
   for k in 1 2; do SPP=8 b/bin/python $F/scene.py all > w/r$k.log 2>&1 & done; wait; ls w/fr/*.png | wc -l;;

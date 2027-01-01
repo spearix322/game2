@@ -13,34 +13,37 @@ bt=60/112;hz=lambda m:440*2**((m-69)/12)
 CH=[[46,53,58,62,65],[43,50,55,58,62],[48,55,60,63,67],[41,48,53,57,60]]
 MN=[[43,50,55,58,62],[39,46,51,55,58],[48,55,60,63,67],[38,45,50,54,57]]
 ID={l['id']:l for l in L};ts=lambda x:ID[x]['t0']
-rs=[l['t0'] for l in L if l['id'][0]=='r'];K=EPS.KEY
+rs=[l['t0'] for l in L if l['id'][0]=='r'] or [0];K=EPS.KEY
 SEC=[('q',0,MN,K,1,1,3),('r',rs[0],CH,K,1,1,2),('r2',rs[len(rs)//2],CH,K+2,1,1,2),('y',ts('y1'),CH,K,0,1,1),('e',ts('y3'),CH,K+2,1,1,2)]
 def sec(t): return [q for q in SEC if q[1]<=t+.02][-1]
-bar=0;t0=0
-starts=[q[1] for q in SEC]+[D]
-for si,(nm,a,PR,tr,dr,ba_,arp) in enumerate(SEC):
-    end=starts[si+1];b=0;t0=a
-    while t0<end-.05:
-        c=[m+tr for m in PR[b%4]];lim=lambda st:t0+st*bt<end-.05
-        for st in (0,1.5,2.5):
-            if not lim(st): continue
-            for m in c[1:]:
-                t=T(1.6);x=(np.sin(2*np.pi*hz(m)*t)+.35*np.sin(4*np.pi*hz(m)*t)*np.exp(-t*5))*np.exp(-t*(2.6 if dr else 1.8))*np.minimum(1,t/.008);add(mu,t0+st*bt,x,.05)
-        if ba_:
-            for st in (0,1.5,2,3.25):
-                if lim(st): t=T(.45);r_=c[0]-12 if c[0]>42 else c[0];add(mu,t0+st*bt,np.sin(2*np.pi*hz(r_)*t)*np.exp(-t*5)*np.minimum(1,t/.01),.2)
-        if dr:
-            for st in (0,1.75,2):
-                if lim(st): t=T(.25);add(mu,t0+st*bt,np.sin(2*np.pi*(45*t+9*(1-np.exp(-t*28))))*np.exp(-t*14),.42)
-            for st in (1,3):
-                if lim(st): t=T(.16);add(mu,t0+st*bt,hp(rng.standard_normal(len(t)),1400)*np.exp(-t*28),.075)
-            for st in range(8):
-                if lim(st*.5): t=T(.05);add(mu,t0+(st*.5+(.06 if st%2 else 0))*bt,hp(rng.standard_normal(len(t)),7000)*np.exp(-t*90),.035)
-        pat={0:(),1:((2.5,3),(3,4),(3.5,2)) if b%2 else (),2:((0,2),(.5,3),(1,4),(2,3),(2.5,4)) if b%2==0 else ((3,4),(3.5,3)),3:((0,4),(2,3)) if b%2==0 else ((1,2),(3,3))}[arp]
-        for st,k_ in pat:
-            if lim(st): t=T(.7);add(mu,t0+st*bt,(np.sin(2*np.pi*hz(c[k_]+12)*t)+.3*np.sin(6*np.pi*hz(c[k_]+12)*t)*np.exp(-t*14))*np.exp(-t*6),.032)
-        b+=1;t0+=4*bt
-mu=lp(mu,6500)
+MUS=__import__('os').environ['EP']+'/music.py';OWN=__import__('os').path.exists(MUS);MG=.55
+if OWN: exec(open(MUS).read())   # an episode may bring its own track
+else:
+    bar=0;t0=0
+    starts=[q[1] for q in SEC]+[D]
+    for si,(nm,a,PR,tr,dr,ba_,arp) in enumerate(SEC):
+        end=starts[si+1];b=0;t0=a
+        while t0<end-.05:
+            c=[m+tr for m in PR[b%4]];lim=lambda st:t0+st*bt<end-.05
+            for st in (0,1.5,2.5):
+                if not lim(st): continue
+                for m in c[1:]:
+                    t=T(1.6);x=(np.sin(2*np.pi*hz(m)*t)+.35*np.sin(4*np.pi*hz(m)*t)*np.exp(-t*5))*np.exp(-t*(2.6 if dr else 1.8))*np.minimum(1,t/.008);add(mu,t0+st*bt,x,.05)
+            if ba_:
+                for st in (0,1.5,2,3.25):
+                    if lim(st): t=T(.45);r_=c[0]-12 if c[0]>42 else c[0];add(mu,t0+st*bt,np.sin(2*np.pi*hz(r_)*t)*np.exp(-t*5)*np.minimum(1,t/.01),.2)
+            if dr:
+                for st in (0,1.75,2):
+                    if lim(st): t=T(.25);add(mu,t0+st*bt,np.sin(2*np.pi*(45*t+9*(1-np.exp(-t*28))))*np.exp(-t*14),.42)
+                for st in (1,3):
+                    if lim(st): t=T(.16);add(mu,t0+st*bt,hp(rng.standard_normal(len(t)),1400)*np.exp(-t*28),.075)
+                for st in range(8):
+                    if lim(st*.5): t=T(.05);add(mu,t0+(st*.5+(.06 if st%2 else 0))*bt,hp(rng.standard_normal(len(t)),7000)*np.exp(-t*90),.035)
+            pat={0:(),1:((2.5,3),(3,4),(3.5,2)) if b%2 else (),2:((0,2),(.5,3),(1,4),(2,3),(2.5,4)) if b%2==0 else ((3,4),(3.5,3)),3:((0,4),(2,3)) if b%2==0 else ((1,2),(3,3))}[arp]
+            for st,k_ in pat:
+                if lim(st): t=T(.7);add(mu,t0+st*bt,(np.sin(2*np.pi*hz(c[k_]+12)*t)+.3*np.sin(6*np.pi*hz(c[k_]+12)*t)*np.exp(-t*14))*np.exp(-t*6),.032)
+            b+=1;t0+=4*bt
+    mu=lp(mu,6500)
 def key(t): x=T(.03);add(fx,t,hp(rng.standard_normal(len(x)),1500)*np.exp(-x*220),rng.uniform(.09,.16))
 def whoosh(t): 
     x=T(.32);w=np.sin(np.pi*x/.32)**2;add(fx,t-.16,lp(hp(rng.standard_normal(len(x)),500),3500)*w,.09)
@@ -60,10 +63,11 @@ def alarm(a,b):
     while a+k*.92<b: x=T(.4);add(fx,a+k*.92,np.sin(2*np.pi*(620+60*np.sin(2*np.pi*2.5*x))*x)*np.sin(np.pi*x/.4),.018);k+=1
 boom(.05)
 for l in L[1:]: whoosh(l['t0']-.03)
-[pop(ts('y3')+.12*k) for k in range(5)];boom(W('y3','save')-.05);ding(W('y3','save'))
+[pop(ts('y3')+.12*k) for k in range(0 if OWN else 5)];boom(W('y3','save')-.05);ding(W('y3','save'))
 exec(open(__import__('os').environ['EP']+'/sfx.py').read())
-env=lp(np.abs(v),4);duck=1/(1+10*np.clip(env,0,1))
+env=lp(np.abs(v),4);duck=1/(1+globals().get('DKG',10)*np.clip(env,0,1))
 fade=np.minimum(1,(D-np.arange(n)/R)/.6)
-x=v*1.0+mu[:n]*duck*.55+fx[:n]*.8;x=np.tanh(x*fade*1.1)
+x=v*1.0+mu[:n]*duck*MG+fx[:n]*.8;x=np.tanh(x*fade*1.1)
+if OWN: y=np.tanh((v+fx[:n]*.8)*fade*1.1);sf.write(S+'nomusic.wav',np.stack([y,y],1),R)
 sf.write(S+'mix.wav',np.stack([x,x],1),R)
-a=env>.03;q=lambda y:20*np.log10(np.sqrt(np.mean(y**2))+1e-9);print('voice',q(v[a]),'music under voice',q((mu[:n]*duck*.55)[a]),'music alone',q((mu[:n]*duck*.55)[~a]),'fx',q(fx[:n]*.8))
+a=env>.03;q=lambda y:20*np.log10(np.sqrt(np.mean(y**2))+1e-9);print('voice',q(v[a]),'music under voice',q((mu[:n]*duck*MG)[a]),'music alone',q((mu[:n]*duck*MG)[~a]),'fx',q(fx[:n]*.8))

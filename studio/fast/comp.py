@@ -64,14 +64,24 @@ def frame(f):
         if yb<H-2: k[-n:]*=rp[::-1][:,None]
         k=k[...,None];rp_=np.dstack([r[...,:3]*(r[...,3:]/255),r[...,3]/255]);PM[yt:yb,x0:x1]=PM[yt:yb,x0:x1]*(1-k)+rp_*k
         PM=wa(PM);im=PM[...,:3]+sc*(1-PM[...,3:])
-    pz=1+.10*(1-e3(u/.22)) if i else 1.0   # punch on every cut
+    CX,CY=.5,.45;pz=1+.10*(1-e3(u/.22)) if i else 1.0   # punch on every cut
     if pz>1.001: im=cv2.warpAffine(im,np.float32([[pz,0,W/2*(1-pz)],[0,pz,H*.45*(1-pz)]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+    if BT_: pz=1+.022*math.exp(-((t/BT_)%1)*5)
+    for a,z,x,y in getattr(EPS,'CUTS',()):
+        if max(a,l['t0']-.06)<=t and a>=l['t0']-.06: pz*=z;CX,CY=x,y
+    if BT_ and pz>1.001: im=cv2.warpAffine(im,np.float32([[pz,0,W*CX*(1-pz)],[0,pz,H*CY*(1-pz)]]),(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
     im=np.clip(im,0,255);im=bloom(im)*VG
     for a in TIPS:
         if a<=t<a+.13: im=im*(1-.3*(1-(t-a)/.13))+255*.3*(1-(t-a)/.13)
     im=np.clip(im,0,255).astype(np.uint8)
     if t<ID['q2']['t0']-.12: z=1+.9*(1-e3((t+.12)/.25))+.03*math.sin(t*14);over(im,scaled(PLIM,z),1290,int(10*math.sin(t*60)*max(0,1-t/.5)))
-    if TIPS[0]<=t<TE:
+    for n,a,w,o in BADGES:
+        a+=ID[n]['t0'];e=next((l['t0'] for l in L if l['t0']>ID[n]['t0']+.1),tl['dur'])-.1
+        if a<=t<e:
+            if w: k=min(len(o)-1,int((t-a)/1.0*len(o)));o=o[k];z=1
+            else: o=o[0];z=1+.26*(1-e3((t-a)/.2))
+            over(im,scaled(o,z*(1+.04*math.exp(-((t/BT_)%1)*6)) if BT_ else z),1400)
+    if TIPS and TIPS[0]<=t<TE:
         n=sum(c<=t for c in TIPS)-1;e=(TIPS+[TE])[n+1];over(im,bar(n,int(20*(t-TIPS[n])/(e-TIPS[n]))),150)
     sv=tm('y3','save')
     if t>=sv: z=1+.7*(1-e3((t-sv)/.22))+.035*math.sin((t-sv)*9);over(im,scaled(PSV,z),1400,0,min(1,(t-sv)/.08+.3))
@@ -80,6 +90,8 @@ def frame(f):
     d=tl['dur']-t
     return im
 PLIM=pill(EPS.HOOK,min(92,int(92*13/max(1,len(EPS.HOOK)))),(214,34,58,255),(255,255,255));PSV=pill('SAVE THIS',112,(255,122,58,255),(24,10,4),1)
+BT_=getattr(EPS,'BEAT',0);COL=dict(red=((214,34,58,255),(255,255,255)),orange=((255,122,58,255),(24,10,4)),green=((32,178,98,255),(255,255,255)),dark=((20,18,32,255),(255,140,80)))
+BADGES=[(n,a,k=='t',[pill(x[:j]+('|' if k=='t' else ''),96,*COL[c]) for j in (range(len(x)+1) if k=='t' else [len(x)])]) for n,a,k,x,c in getattr(EPS,'BADGE',())]
 RES=os.environ.get('RES','720x1280').split('x');RX,RY=int(int(RES[0])*1.125),int(int(RES[1])*1.125)
 if __name__=='__main__':
     if sys.argv[1]=='still':

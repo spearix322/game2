@@ -242,7 +242,7 @@ MD=dict(
  c6=(('#ffc898',165),('#ff5f8a',190),('#5a6cff',190),('#8080ff',50),('#7a62ff',80),('#33307a',.38),12,14,1.1),
  c7=(('#ffce9c',135),('#4f8cff',190),('#4a5cff',190),('#5a78ff',45),('#4a5ce0',65),('#1f2a60',.33),13,15,1.0),
  d =(('#ffd8c0',200),('#ff9fb0',190),('#8ab0ff',170),('#e0c8ff',70),('#ffc8c0',95),('#8a8cc8',.52),4,4,1.6))
-CHS=[('o',0)]+[(m_,LN[ID[n_]]['t0']) for m_,n_ in EPS.MOOD];INST={m_ for m_,n_ in EPS.MOOD if LN[ID[n_]]['shot'][0]=='s'}
+CHS=[('o',0)]+[(m_,LN[ID[n_]]['t0']) for m_,n_ in EPS.MOOD];INST={m_ for m_,n_ in EPS.MOOD if LN[ID[n_]]['shot'][0]=='s' or getattr(EPS,'SNAP',0)}
 IM={k:bpy.data.images.load(S+f'w/win_{k}.png') for k in MD}
 w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;bg=next(n for n in w.node_tree.nodes if n.type=='BACKGROUND')
 def emis(m,v): next(x for x in m.node_tree.nodes if x.type=='BSDF_PRINCIPLED').inputs['Emission Strength'].default_value=v

@@ -1,0 +1,10 @@
+{
+ "title": "One command to fix a bug? I made /fix-everything",
+ "description": "That bug, again? /fix-everything is not built into Claude Code. It's my own command, and you can make yours in a minute:\n\n1. Make the file .claude/skills/fix-everything/SKILL.md\n2. Write in it: \"Run the tests. Find the real cause of every error. Fix it. Run the tests again until they pass. Never delete or skip a test. Show me what you changed.\"\n3. In Claude Code, type /fix-everything\n\nGood to know: it won't fix every bug in one try, so commit your code first and read the changes.\n\nWhat would your one command do?\n\n#claudecode #vibecoding #aicoding",
+ "tags": "claude code, custom slash command, claude code skills, fix bugs with ai, vibe coding, ai coding, debugging, claude code tips",
+ "caption": "That bug. AGAIN. 😤\n\n/fix-everything is my own command, not a built-in one. Make yours in a minute:\n\n1. Make the file .claude/skills/fix-everything/SKILL.md\n2. Write in it: \"Run the tests. Find the real cause of every error. Fix it. Run the tests again until they pass. Never delete or skip a test. Show me what you changed.\"\n3. In Claude Code, type /fix-everything\n\nCommit your code first, and read the changes.\n\nSave this, so you don't lose it 🔖\nWhat would your one command do?\n\n#claudecode #vibecoding #aicoding #buildinpublic #aitools",
+ "sources": [
+  "https://code.claude.com/docs/en/skills"
+ ],
+ "x_text": "That bug. AGAIN. 😤\n\nSo I made my own Claude Code command:\n\n1. Create .claude/skills/fix-everything/SKILL.md\n2. Write: run tests, fix the cause, repeat\n3. Type /fix-everything\n\n#claudecode #vibecoding"
+}

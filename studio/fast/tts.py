@@ -12,7 +12,12 @@ k=Kokoro(P,S+'models/voices-v1.0.bin')
 # id, speaker, shot, gap after, text ; word "shown{spoken}" (_ = space in spoken)
 L=EPS.L
 SR=24000;out=[np.zeros(int(.12*SR))];t=.12;tl=[]
+AT=getattr(EPS,'AT',{})   # optional fixed line starts, for cuts on the beat
 for id_,sp,shot,gap,txt in L:
+    if id_ in AT:
+        z=AT[id_]-t
+        if z<0: print('LATE',id_,round(z,2))
+        z=max(0,int(z*SR));out.append(np.zeros(z));t+=z/SR
     if sp=='none':
         tl.append(dict(id=id_,sp=sp,shot=shot,t0=t,t1=t+gap,words=[],ph=[]));out.append(np.zeros(int(gap*SR)));t+=int(gap*SR)/SR;continue
     toks=[(w.split('{')[0]+w.split('}')[-1] if '{' in w else w, (w.split('{')[1].replace('}','').replace('_',' ') if '{' in w else w)) for w in txt.split()]
@@ -45,6 +50,7 @@ for id_,sp,shot,gap,txt in L:
     a=a/np.sqrt(np.mean(a**2))*.1
     tl.append(dict(id=id_,sp=sp,shot=shot,t0=t,t1=t+len(a)/SR,words=words,ph=[(p[0],t+p[1],t+p[2]) for p in ph]))
     out+=[a,np.zeros(int(gap*SR))];t+=len(a)/SR+int(gap*SR)/SR
+z=max(0,int((getattr(EPS,'END',0)-t)*SR));out.append(np.zeros(z));t+=z/SR
 x=np.concatenate(out);sf.write(S+'w/voice.wav',np.tanh(x*1.6)/1.6*1.5,SR)
 json.dump(dict(dur=t,lines=tl),open(S+'w/tl.json','w'))
 print(t);[print(l['id'],round(l['t0'],2),l['sp'],l['shot'],[(w[0],round(w[1],2)) for w in l['words']][:20]) for l in tl]
